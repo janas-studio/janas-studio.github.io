@@ -10,20 +10,25 @@
 <style>
 :root{--bar:#1c1c1c;--text:#1c1c1c;--heading:#493b31;--banner-text:#f9f9f9}
 *{box-sizing:border-box}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:80px}
 body{margin:0;background:#fff;color:var(--text);font:16px/1.38 Montserrat,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere}
 /* 상단 바: 배너 위에서는 투명, 내리면 어두운 바탕(구글 사이트와 같은 동작) */
-.bar{position:fixed;top:0;left:0;right:0;z-index:10;height:56px;display:flex;align-items:center;gap:16px;padding:0 24px;transition:background-color .2s}
+.bar{position:fixed;top:0;left:0;right:0;z-index:10;height:64px;display:flex;align-items:center;gap:16px;padding:0 24px;transition:background-color .2s}
 .bar.solid{background:var(--bar);box-shadow:0 1px 3px rgba(0,0,0,.3)}
-.bar .logo{display:flex;flex-direction:column;align-items:center;justify-content:center;width:45px;height:40px;flex:none}
-.bar .logo img{display:block}
-.bar .logo .mark{height:26px;width:auto}
-.bar .logo .word{width:45px;height:auto;margin-top:2px}
+/* 로고(2026-12-04 사용자 요청: 너무 작음): 구글 사이트식 작은 세로 로고 대신 홈처럼 캐릭터 + 회사 글자를 가로로.
+   크기는 홈 머리 줄의 작은 화면 값과 비슷하게(캐릭터 40px·글자 150px, 좁은 화면 32px·110px). */
+.bar .logo{display:flex;align-items:center;gap:10px;flex:none}
+.bar .logo img{display:block;flex-shrink:0}
+.bar .logo .mark{width:40px;height:40px;object-fit:contain}
+.bar .logo .word{width:150px;height:auto}
+@media(max-width:600px){.bar{gap:12px;padding:0 16px}.bar .logo{gap:8px}.bar .logo .mark{width:32px;height:32px}.bar .logo .word{width:110px}
+  /* 좁은 화면은 자리가 모자라 위 바의 문서 이름을 숨김(같은 이름이 배너에 크게 있음) */
+  .bar .name{display:none}}
 .bar .name{color:var(--banner-text);font-size:20px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar .lang{margin-left:auto;color:var(--banner-text);font-size:14px;text-decoration:none;border:1px solid rgba(249,249,249,.5);border-radius:16px;padding:4px 12px;white-space:nowrap}
 .bar .lang:hover,.bar .lang:focus-visible{background:rgba(249,249,249,.15)}
 /* 배너: 구글 사이트 기본 머리글 그림(어두운 사선 무늬)을 CSS로 다시 그림 */
-.banner{position:relative;height:340px;display:flex;align-items:center;justify-content:center;padding:56px 24px 0;overflow:hidden;
+.banner{position:relative;height:340px;display:flex;align-items:center;justify-content:center;padding:64px 24px 0;overflow:hidden;
   background:
     linear-gradient(118deg,rgba(0,0,0,.28) 0 22%,transparent 22%),
     linear-gradient(62deg,transparent 0 30%,rgba(0,0,0,.18) 30% 46%,transparent 46%),
@@ -51,7 +56,7 @@ footer a{color:inherit}
 @media (max-width:600px){
   .bar{padding:0 16px;gap:12px}
   .bar .name{font-size:17px}
-  .banner{height:220px;padding:56px 16px 0}
+  .banner{height:220px;padding:64px 16px 0}
   .banner h1{font-size:32px}
   main{padding:24px 16px 40px}
   main h2{font-size:21px;margin-top:32px}
@@ -61,7 +66,7 @@ footer a{color:inherit}
 </style>
 </head><body>
 <header class="bar">
-<a class="logo" href="../../../en" aria-label="JANAS Studio home"><img class="mark" src="../../../company-character.webp" alt="" width="25" height="26"><img class="word" src="../../../company-logo.webp" alt="" width="45" height="15"></a>
+<a class="logo" href="../../../en" aria-label="JANAS Studio home"><img class="mark" src="../../../company-character.webp" alt="" width="489" height="512"><img class="word" src="../../../company-logo.webp" alt="" width="1000" height="334"></a>
 <a class="name" href="./">Legal &amp; Licenses</a>
 <a class="lang" href="../ko/" hreflang="ko" lang="ko">한국어</a>
 </header>
