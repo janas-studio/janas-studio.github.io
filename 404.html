@@ -3,7 +3,7 @@
      어느 주소(/privacy/xyz 등)에서든 보이므로 그림·링크는 사이트 맨 위 기준 주소(/...)로 씁니다.
      왼쪽 그림은 게임이 계속 늘어나므로 특정 게임 그림이 아닌 회사 로고로 둡니다.
      한국어·영어를 한 화면에 함께 둬서 언어 판별 스크립트가 필요 없습니다.
-     글꼴은 홈과 같이 본문 JanasRound(나눔스퀘어라운드 수정본), 큰 “404”는 주아입니다(2026-12-04).
+     글꼴은 홈과 같이 본문 JanasSans(Pretendard 수정본), 큰 “404”는 여기어때 잘난체(공식 파일 그대로)입니다(2026-12-04).
      이 페이지 글자도 tools/build_site_fonts.py가 부분 글꼴에 넣습니다. -->
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>페이지를 찾을 수 없어요 | 자나스 스튜디오</title>
@@ -12,12 +12,10 @@
 <meta name="theme-color" content="#23242B">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png">
 <style>
-@font-face{font-family:Jua;src:url('/fonts/jua.woff') format('woff');font-weight:400 900;font-display:swap}
-@font-face{font-family:JanasRound;src:url('/fonts/janas-round-regular.woff') format('woff');font-weight:400 500;font-display:swap}
-@font-face{font-family:JanasRound;src:url('/fonts/janas-round-bold.woff') format('woff');font-weight:600 700;font-display:swap}
-@font-face{font-family:JanasRound;src:url('/fonts/janas-round-extrabold.woff') format('woff');font-weight:800 900;font-display:swap}
+@font-face{font-family:Jalnan;src:url('/fonts/Jalnan.ttf') format('truetype');font-weight:400 900;font-display:swap}
+@font-face{font-family:JanasSans;src:url('/fonts/janas-sans.woff') format('woff');font-weight:45 930;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#23242B;color:#f5f5f7;font-family:JanasRound,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#23242B;color:#f5f5f7;font-family:JanasSans,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
 a{color:inherit;text-decoration:none}
 /* 상단: 홈과 같은 로고(누르면 홈으로) */
 header{width:min(1240px,90%);margin:0 auto;padding:18px 0;border-bottom:1px solid #ffffff20}
@@ -31,7 +29,7 @@ main{flex:1;display:flex;align-items:center;justify-content:center;padding:40px 
 .art{flex:none;width:clamp(150px,24vw,230px);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(8px,1.4vw,14px)}
 .art .mark{display:block;width:62%;height:auto}
 .art .word{display:block;width:72%;height:auto}
-.code{margin:0;font-family:Jua,sans-serif;font-size:clamp(64px,11vw,110px);line-height:1;color:#00CE9D;letter-spacing:.02em}
+.code{margin:0;font-family:Jalnan,sans-serif;font-size:clamp(64px,11vw,110px);line-height:1;color:#00CE9D;letter-spacing:.02em}
 h1{margin:14px 0 6px;font-size:clamp(24px,3.4vw,34px);line-height:1.35;font-weight:800}
 .en-title{margin:0 0 16px;font-size:clamp(16px,2vw,19px);color:#c8b2ed;font-weight:600}
 p.desc{margin:0 0 4px;font-size:15px;line-height:1.7;color:#c8c6d0}

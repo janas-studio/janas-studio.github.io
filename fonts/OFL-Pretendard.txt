@@ -1,8 +1,19 @@
-Copyright 2018 The Jua Project Authors
+Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name 'Pretendard'.
+
+Copyright 2014-2021 Adobe (http://www.adobe.com/),
+with Reserved Font Name 'Source'.
+Source is a trademark of Adobe in the United States and/or other countries.
+
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter),
+with Reserved Font Name 'Inter'.
+
+Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS),
+with Reserved Font Name 'M PLUS 1'.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------
@@ -91,3 +102,9 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+----
+이 사이트의 fonts/janas-sans.woff 는 위 Pretendard(1.3.9, 가변 굵기)에서 사이트에 쓰는 글자만 남기고
+woff 형식으로 바꾼 수정본입니다. 라이선스의 예약 글꼴 이름 조항에 따라 글꼴 이름을 JanasSans로 바꿨습니다.
+This site's fonts/janas-sans.woff is a Modified Version of Pretendard (subset and converted to WOFF),
+renamed to "JanasSans" as required by the Reserved Font Name clause.
