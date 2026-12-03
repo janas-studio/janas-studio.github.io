@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- 없는 주소로 들어왔을 때 GitHub Pages가 대신 보여 주는 페이지(2026-12-04).
+     어느 주소(/privacy/xyz 등)에서든 보이므로 그림·링크는 사이트 맨 위 기준 주소(/...)로 씁니다.
+     한국어·영어를 한 화면에 함께 둬서 언어 판별 스크립트가 필요 없습니다.
+     한국어 문장은 홈의 부분 글꼴(티머니)에 없는 글자가 있어 시스템 글꼴로, 큰 “404”만 잘난체로 씁니다. -->
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>페이지를 찾을 수 없어요 | 자나스 스튜디오</title>
+<!-- 검색 결과에 이 페이지가 나오지 않게 합니다. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#23242B">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png">
+<style>
+@font-face{font-family:Jalnan;src:url('/jalnan.woff2') format('woff2');font-weight:400 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#23242B;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+/* 상단: 홈과 같은 로고(누르면 홈으로) */
+header{width:min(1240px,90%);margin:0 auto;padding:18px 0;border-bottom:1px solid #ffffff20}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand img:first-child{width:42px;height:42px;object-fit:contain}
+.brand img:last-child{width:150px;height:auto}
+/* 가운데: 기울어진 강아지 그림 카드 + 큰 404 + 안내 + 버튼 */
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:40px 20px 56px}
+.box{display:flex;align-items:center;gap:clamp(28px,6vw,72px);max-width:880px}
+.art{flex:none;width:clamp(150px,24vw,230px);border:8px solid #30313b;border-radius:18px;transform:rotate(-6deg);box-shadow:0 18px 40px #00000055;background:#30313b}
+.art img{display:block;width:100%;height:auto;border-radius:10px}
+.code{margin:0;font-family:Jalnan,sans-serif;font-size:clamp(64px,11vw,110px);line-height:1;color:#00CE9D;letter-spacing:.02em}
+h1{margin:14px 0 6px;font-size:clamp(24px,3.4vw,34px);line-height:1.35;font-weight:800}
+.en-title{margin:0 0 16px;font-size:clamp(16px,2vw,19px);color:#c8b2ed;font-weight:600}
+p.desc{margin:0 0 4px;font-size:15px;line-height:1.7;color:#c8c6d0}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:100px;padding:13px 22px;font-size:15px;font-weight:700;background:#9261E8;color:#fff;transition:background .2s,color .2s,transform .2s}
+.btn:hover,.btn:focus-visible{background:#00CE9D;color:#23242B;transform:translateY(-2px)}
+.btn.line{background:none;border:1.5px solid #ffffff40;color:#f5f5f7}
+.btn.line:hover,.btn.line:focus-visible{border-color:#00CE9D;background:#00CE9D;color:#23242B}
+footer{width:min(1240px,90%);margin:0 auto;padding:18px 0 26px;border-top:1px solid #ffffff20;font-size:13px;color:#9a97a8}
+/* 좁은 화면: 그림을 위로, 글을 가운데 정렬 */
+@media(max-width:640px){
+  .box{flex-direction:column;text-align:center;gap:26px}
+  .actions{justify-content:center}
+  .brand img:last-child{width:130px}
+}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover,.btn:focus-visible{transform:none}}
+</style>
+</head><body>
+<header><a class="brand" href="/" aria-label="자나스 스튜디오 홈"><img src="/company-character.webp" alt="" width="42" height="42"><img src="/company-logo.webp" alt="자나스 스튜디오 JANAS Studio" width="150" height="50"></a></header>
+<main>
+  <div class="box">
+    <div class="art"><img src="/hero-dog.webp" alt="고깔모자를 쓴 강아지 보석 도안" width="230" height="230"></div>
+    <div>
+      <p class="code" aria-hidden="true">404</p>
+      <h1>페이지를 찾을 수 없어요</h1>
+      <p class="en-title" lang="en">Page not found</p>
+      <p class="desc">주소가 바뀌었거나 없는 페이지예요. 홈에서 다시 찾아보세요.</p>
+      <p class="desc" lang="en">The page may have moved or no longer exists.</p>
+      <div class="actions">
+        <a class="btn" href="/">홈으로 가기 →</a>
+        <a class="btn line" href="/en" lang="en">Go to Home →</a>
+        <a class="btn line" href="/#games">게임 보기 / Games</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>© 2026 자나스 스튜디오(JANAS Studio).</footer>
+</body></html>
