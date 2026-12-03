@@ -60,4 +60,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/terms/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/terms/ko/"/>
   </url>
+  <!-- 데이터 삭제 안내 한국어판(data-deletion/ko/)·영어판(data-deletion/en/), 2026-12-04 추가. 고치면 lastmod 갱신. -->
+  <url>
+    <loc>https://janas-studio.com/data-deletion/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/data-deletion/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/data-deletion/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/data-deletion/ko/"/>
+  </url>
+  <url>
+    <loc>https://janas-studio.com/data-deletion/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/data-deletion/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/data-deletion/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/data-deletion/ko/"/>
+  </url>
 </urlset>

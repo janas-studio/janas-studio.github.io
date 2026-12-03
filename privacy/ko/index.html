@@ -43,6 +43,9 @@ main li li{margin:12px 0}
 main a{color:var(--text);text-decoration:underline;text-decoration-color:rgba(28,28,28,.35);text-underline-offset:2px}
 main a:hover{text-decoration-color:currentColor}
 footer{border-top:1px solid #e6e6e6;color:#5f5f5f;font-size:14px}
+/* 아래쪽 공용 문서 링크 줄(처리방침·약관·데이터 삭제 안내, 2026-12-04). 지금 보는 문서는 굵게 */
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+footer nav a[aria-current]{font-weight:700;text-decoration:none}
 footer div{max-width:928px;margin:0 auto;padding:20px 24px;display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 footer a{color:inherit}
 @media (max-width:600px){
@@ -202,7 +205,7 @@ footer a{color:inherit}
 <p>① 이 개인정보 처리방침은 2026년 11월 14일부터 적용됩니다. 이전 개인정보 처리방침은 2026년 11월 10일부터 2026년 11월 13일까지, 그 이전 방침은 2026년 11월 9일, 그 이전 방침은 2026년 11월 8일, 그 이전 방침은 2026년 10월 16일부터 2026년 11월 7일까지, 그 이전 방침은 2026년 10월 14일부터 2026년 10월 15일까지 적용되었습니다.</p>
 <p>② 개인정보 처리방침의 내용 추가, 삭제 및 수정이 있을 경우에는 시행 7일 전부터 본 페이지를 통하여 고지합니다. 다만, 정보주체의 권리에 중요한 변경이 있을 경우에는 시행 30일 전부터 고지합니다.</p>
 </main>
-<footer><div><span>© 2026 JANAS Studio</span><a href="../../">홈페이지</a></div></footer>
+<footer><div><span>© 2026 JANAS Studio</span><nav aria-label="공용 문서"><a href="../../privacy/ko/" aria-current="page">개인정보 처리방침</a><a href="../../terms/ko/">서비스 이용약관</a><a href="../../data-deletion/ko/">데이터 삭제 안내</a></nav><a href="../../">홈페이지</a></div></footer>
 <script>
 // 파일로 직접 열면(file://) 폴더 주소가 index.html을 열지 않고 폴더 목록을 보여 주므로,
 // 그때만 '…/'로 끝나는 상대 링크(../, en/ 등)에 index.html을 붙입니다.

@@ -43,6 +43,9 @@ main li li{margin:12px 0}
 main a{color:var(--text);text-decoration:underline;text-decoration-color:rgba(28,28,28,.35);text-underline-offset:2px}
 main a:hover{text-decoration-color:currentColor}
 footer{border-top:1px solid #e6e6e6;color:#5f5f5f;font-size:14px}
+/* 아래쪽 공용 문서 링크 줄(처리방침·약관·데이터 삭제 안내, 2026-12-04). 지금 보는 문서는 굵게 */
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+footer nav a[aria-current]{font-weight:700;text-decoration:none}
 footer div{max-width:928px;margin:0 auto;padding:20px 24px;display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 footer a{color:inherit}
 @media (max-width:600px){
@@ -108,7 +111,7 @@ footer a{color:inherit}
 <li>Email: pioneer.janas@gmail.com</li>
 </ul>
 </main>
-<footer><div><span>© 2026 JANAS Studio</span><a href="../../../en">Home</a></div></footer>
+<footer><div><span>© 2026 JANAS Studio</span><nav aria-label="Policies"><a href="../../../privacy/en/">Privacy Policy</a><a href="../../../terms/en/">Terms of Service</a><a href="../../../data-deletion/en/">Data Deletion</a></nav><a href="../../../en">Home</a></div></footer>
 <script>
 // 파일로 직접 열면(file://) 폴더 주소가 index.html을 열지 않고 폴더 목록을 보여 주므로,
 // 그때만 '…/'로 끝나는 상대 링크(../, en/ 등)에 index.html을 붙입니다.
