@@ -3,14 +3,14 @@
   <!-- 한국어판(루트 index.html)·영어판(/en = en.html, 2026-11-27부터 별도 페이지, 예전 ?lang=en)을 서로 연결합니다(index.html·en.html의 hreflang과 같음). -->
   <url>
     <loc>https://janas-studio.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/"/>
   </url>
   <url>
     <loc>https://janas-studio.com/en</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/"/>
@@ -44,5 +44,20 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/glee/legal/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/glee/legal/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/glee/legal/ko/"/>
+  </url>
+  <!-- 서비스 이용약관 한국어판(terms/ko/)·영어판(terms/en/), 2026-12-04 추가. 약관을 고치면 lastmod 갱신. -->
+  <url>
+    <loc>https://janas-studio.com/terms/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/terms/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/terms/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/terms/ko/"/>
+  </url>
+  <url>
+    <loc>https://janas-studio.com/terms/en/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/terms/ko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/terms/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/terms/ko/"/>
   </url>
 </urlset>
