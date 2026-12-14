@@ -29,5 +29,6 @@ if(pageLanguage==='ko'&&wanted==='en'&&!isCrawler){location.replace(pageHref('en
 // 파일로 직접 열면(file://) 폴더 주소(privacy/ko/·glee/legal/en/ 등)가 index.html 대신 폴더 목록을 보여 주므로, 그때만 링크 끝에 index.html을 붙입니다.
 // 실제 사이트에서는 깔끔한 주소를 그대로 씁니다. 외부 주소·#·mailto는 건드리지 않습니다(법률 페이지에도 같은 규칙이 있음).
 // localHref는 언어를 바꿀 때 법률 링크를 다시 넣는 translatePage에서도 씁니다(함수 선언이라 위에서 먼저 불러도 됨).
-function localHref(h){return location.protocol==='file:'&&/^[^:#\/][^:]*\/(\?.*)?$/.test(h)?h.replace(/\/(\?.*)?$/,'/index.html$1'):h;}
+// 바꿀 주소를 함수로 만듦(2026-12-14): 치환 기호($ 1)를 주소 글자에 붙여 두면 구글이 그것까지 주소로 읽어 없는 주소(404)로 보고함
+function localHref(h){return location.protocol==='file:'&&/^[^:#\/][^:]*\/(\?.*)?$/.test(h)?h.replace(/\/(\?.*)?$/,(m,q)=>'/index.html'+(q||'')):h;}
 document.querySelectorAll('a[href]').forEach(a=>a.setAttribute('href',localHref(a.getAttribute('href'))));
