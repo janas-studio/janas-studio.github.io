@@ -1,34 +1,49 @@
-const translations={
-'도안 2-33':'Patterns 2-33',
-'개인정보 처리방침':'Privacy Policy','서비스 이용약관':'Terms of Service','데이터 삭제 안내':'Data Deletion','정책':'Policies','문의':'Contact','게임 이용 문의, 버그 제보, 제안은 이메일로 보내 주세요.':'Questions, bug reports, or ideas? Send us an email.','법률 및 라이선스':'Legal & Licenses','Glee Coloring의 법률 및 라이선스 안내입니다.':'Legal information and licenses for Glee Coloring.','법률 및 라이선스 보기 →':'View legal information & licenses →',
-'고깔모자를 쓴 골든리트리버 강아지 보석 도안':'Golden retriever puppy in a party hat, gem artwork','금빛 눈 아기 고양이 보석 도안':'Golden-eyed kitten gem artwork','가볍게 시작하고, 기분 좋게 완성하는 퍼즐.':'Puzzles that are easy to start and satisfying to finish.','나만의 작은 작품':'Your own little masterpiece','손끝에서 완성되는 알록달록한 그림.':'Colorful artwork brought to life at your fingertips.',
-"알록달록한 보석으로 채워지는 귀여운 세상.":"Discover a charming world of colorful gems. ","도안을 완성하는 재미부터 작품을 모으는 기쁨까지,":"Finish delightful pictures and build your own collection. ","차곡차곡 쌓이는 작은 성취를 즐겨보세요.":"Enjoy every little achievement along the way.",
-'게임':'Games','작품 갤러리':'Gallery','스튜디오':'Studio','작은 퍼즐,':'Little puzzles,','반짝이는 하루.':'brighter days.','한 조각씩 채우는 즐거움.':'Joy, one piece at a time.','자나스 스튜디오는 퍼즐로 일상에':'At JANAS Studio, we bring','기분 좋은 순간을 더합니다.':'little moments of joy to your day.','우리의 게임 만나보기':'Explore our game','한 조각의 즐거움':'JOY IN EVERY PIECE','나만의 반짝이는 작품':'YOUR OWN SPARKLING ART','손끝에서 시작되는':'A little joy,','작은 즐거움':'at your fingertips','귀여운 그림과 반짝이는 보석.':'Cute pictures. Sparkling gems.','조금씩 완성되는 나만의 작품을 만나보세요.':'Watch your own artwork come to life, one gem at a time.','글리 컬러링 · 보석 퍼즐':'Glee Coloring · Gem puzzle','보석을 모아,':'Collect gems.','나만의 그림을 완성해요.':'Create your own art.','알록달록한 보석으로 채워지는 귀여운 세상.도안을 완성하는 재미부터 작품을 모으는 기쁨까지,차곡차곡 쌓이는 작은 성취를 즐겨보세요.':'Discover a charming world of colorful gems. Finish delightful pictures, build your collection, and enjoy every little achievement along the way.','다양한 캐릭터와 아기자기한 도안':'Charming characters and delightful designs','완성한 작품을 모으는 나만의 컬렉션':'Your own collection of completed artworks','저장하고, 인쇄하고, 직접 만드는 즐거움':'Save, print, and bring your art to life','게임 화면 살펴보기':'See the game','App Store에서 다운로드':'Download on the App Store','Google Play에서 다운로드':'Get it on Google Play','게임 속 반짝이는 순간들':'Sparkling moments in the game','한 칸 한 칸, 귀여움 가득.':'A little cuteness in every gem.','어떤 작품이 마음에 드나요?':'Which one is your favorite?','그림을 눌러 더 크게 감상해 보세요.':'Select an artwork to take a closer look.','즐거움은 작은 것에서':'We believe joy','시작된다고 믿어요.':'starts small.','바쁜 하루 중 잠깐의 여유.':'A quiet break in a busy day.','퍼즐 하나를 풀고, 그림 하나를 완성하는 순간.':'The moment you solve a puzzle or finish a picture.','자나스 스튜디오는 그 작고 기분 좋은 경험을 만듭니다.':'At JANAS Studio, we create these small, happy experiences.','작은 즐거움을 만드는 게임 스튜디오':'A game studio creating little moments of joy','퍼즐로 일상에 즐거움을 더합니다.':'Bringing everyday joy through puzzles.','맨 위로 ↑':'Back to top ↑',
-'노란 아기 오리':'Little yellow duck','왕관 쓴 유령':'Crowned ghost','왕관 쓴 고양이':'Crowned cat','꿈꾸는 유니콘':'Dreamy unicorn','보석을 모아 그림을 완성해요':'Collect gems and complete your picture','귀여운 도안이 한가득':'So many adorable designs','오늘도 반짝이는 시작':'A sparkling start to your day','완성한 작품을 사진첩에':'Save finished art to your photos','나만의 작품을 모아요':'Build your own art collection','완성의 기쁨, 특별한 선물':'The joy of finishing, a special reward','저장하고 직접 만들어봐요':'Save it and create it yourself','이미지 닫기':'Close image','자나스 스튜디오 홈':'JANAS Studio home','주 메뉴':'Main navigation','귀여운 보석 도안 작품':'Charming gem artworks','분홍색 배경의 체리푸딩 보석 도안':'Cherry pudding gem art on a pink background','밝은 청록색 배경의 리본 종 보석 도안':'Ribbon bell gem art on a turquoise background','고양이 보석 도안을 완성한 실제 게임 화면':'Actual game screen with a completed cat artwork','자나스 스튜디오 캐릭터':'JANAS Studio character','자나스 스튜디오 JANAS Studio':'JANAS Studio — JANAS Studio','Glee Coloring 앱 아이콘':'Glee Coloring app icon'};
-let manualLanguageChosen=false;let language='ko';const originalText=new WeakMap(),originalAttributes=new WeakMap();
-function translate(value){if(translations[value])return translations[value];if(value.endsWith(' 크게 보기'))return translate(value.replace(' 크게 보기',''))+' — enlarge';if(value.endsWith(' 보석 도안'))return translate(value.replace(' 보석 도안',''))+' gem artwork';return value;}
-// translatePage는 글자·대체 글을 바꾸고, 스토어 배지(img[data-badge])도 언어에 맞는 badges/<이름>-ko|en 그림으로, 언어별 주소가 있는 링크(a[data-href-ko|en])는 그 주소로 바꿉니다(2026-11-13).
-function translatePage(){const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let node;while(node=walker.nextNode()){if(node.parentElement.closest('script,style,.language-switch'))continue;if(!originalText.has(node))originalText.set(node,node.nodeValue);const original=originalText.get(node);node.nodeValue=language==='en'?original.replace(original.trim(),translate(original.trim())):original;}document.querySelectorAll('[alt],[aria-label]').forEach(el=>{if(el.closest('.language-switch'))return;if(!originalAttributes.has(el))originalAttributes.set(el,{alt:el.getAttribute('alt'),label:el.getAttribute('aria-label')});const a=originalAttributes.get(el);if(a.alt!==null)el.setAttribute('alt',language==='en'?translate(a.alt):a.alt);if(a.label!==null)el.setAttribute('aria-label',language==='en'?translate(a.label):a.label);});document.querySelectorAll('a[data-href-en]').forEach(a=>{a.href=language==='en'?a.dataset.hrefEn:a.dataset.hrefKo;});document.querySelectorAll('img[data-badge]').forEach(img=>{const [name,ext]=img.dataset.badge.split('.');img.src='badges/'+name+'-'+(language==='en'?'en':'ko')+'.'+ext;});document.getElementById('legal-link').setAttribute('href',localHref('glee/legal/'+language+'/'));document.querySelectorAll('#track button').forEach((button,i)=>{const src='screen-'+(language==='en'?'en-':'')+String(i+1).padStart(3,'0')+'.webp';button.querySelector('img').src=src;button.onclick=()=>showImage(src,titles[i]);});document.documentElement.lang=language;document.title=language==='en'?'JANAS Studio | Little puzzles, brighter days':'자나스 스튜디오 | 작은 퍼즐, 반짝이는 하루';document.querySelectorAll('[data-language]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.language===language)));}
-const originalShowImage=showImage;showImage=(src,title)=>{originalShowImage(src,language==='en'?translate(title):title);};
-// 2026-11-27부터 한국어판(index.html, 주소 /)과 영어판(en.html, 주소 /en — tools/build_en_page.py가 만듦)이 따로 있고 이 파일을 함께 씁니다.
-// 예전에는 한 페이지를 화면에서만 영어로 바꿨는데(?lang=en), 검색 로봇이 받는 HTML이 한국어 그대로라 구글이 영어판을 중복으로 보고 색인하지 않았습니다.
-// 페이지 언어는 <html data-page-lang="en">(영어판)으로 구분합니다. 영어판의 본문은 이미 영어이고, 여기서는 스크립트가 만드는 부분(게임 화면·갤러리 제목 등)만 바꿉니다.
-const pageLanguage=document.documentElement.dataset.pageLang==='en'?'en':'ko';
-// 다른 언어 페이지 주소: 사이트에서는 ./(=/)·en(=/en, GitHub Pages가 en.html을 엶), 파일로 직접 열거나 내 컴퓨터 서버(localhost·127.0.0.1)에서는 index.html·en.html. 보던 위치(#games 등)는 이어 갑니다.
-function pageHref(lang){const local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);return(lang==='en'?(local?'en.html':'en'):(local?'index.html':'./'))+location.hash;}
-// KO/EN 버튼: 선택을 저장하고, 지금 페이지와 다른 언어면 그 언어 페이지로 옮깁니다.
-function setLanguage(value){manualLanguageChosen=true;try{localStorage.setItem('janas-language',value)}catch{}if(value!==pageLanguage){location.href=pageHref(value);return;}language=value;translatePage();}
-document.querySelectorAll('[data-language]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.language)));let saved;try{saved=localStorage.getItem('janas-language')}catch{}const requested=new URLSearchParams(location.search).get('lang');const explicitLanguage=['ko','en'].includes(requested)?requested:['ko','en'].includes(saved)?saved:null;
-// 한국어판에서 언어 결정 순서: ?lang= 주소(예전 링크) → 저장된 선택(KO/EN 버튼) → 브라우저 언어(한국어면 ko, 그 외 en). 영어로 정해지면 영어판(/en)으로 옮깁니다.
-// 영어판(/en)은 주소대로 항상 영어로 둡니다(검색에서 /en을 누른 사람은 영어를 원함).
-// 디자인 원본(ChatGPT Sites)에 있던 국가 확인(/cdn-cgi/trace)은 GitHub Pages에서 동작하지 않아 뺐습니다.
-// 검색 로봇(2026-10-27)은 옮기지 않습니다. 로봇은 각 페이지를 HTML 그대로 읽고, 대표 주소(canonical)는 두 페이지 HTML에 직접 적혀 있습니다.
-const isCrawler=/bot|crawl|spider|slurp|lighthouse|google-inspectiontool/i.test(navigator.userAgent||'');
-const wanted=explicitLanguage||(isCrawler||/^ko(?:-|$)/i.test(navigator.language||'')?'ko':'en');
-if(pageLanguage==='ko'&&wanted==='en'&&!isCrawler){location.replace(pageHref('en'));}else{language=pageLanguage;translatePage();}
-// 파일로 직접 열면(file://) 폴더 주소(privacy/ko/·glee/legal/en/ 등)가 index.html 대신 폴더 목록을 보여 주므로, 그때만 링크 끝에 index.html을 붙입니다.
-// 실제 사이트에서는 깔끔한 주소를 그대로 씁니다. 외부 주소·#·mailto는 건드리지 않습니다(법률 페이지에도 같은 규칙이 있음).
-// localHref는 언어를 바꿀 때 법률 링크를 다시 넣는 translatePage에서도 씁니다(함수 선언이라 위에서 먼저 불러도 됨).
-// 바꿀 주소를 함수로 만듦(2026-12-14): 치환 기호($ 1)를 주소 글자에 붙여 두면 구글이 그것까지 주소로 읽어 없는 주소(404)로 보고함
-function localHref(h){return location.protocol==='file:'&&/^[^:#\/][^:]*\/(\?.*)?$/.test(h)?h.replace(/\/(\?.*)?$/,(m,q)=>'/index.html'+(q||'')):h;}
-document.querySelectorAll('a[href]').forEach(a=>a.setAttribute('href',localHref(a.getAttribute('href'))));
+// 한국어 홈(/)과 영어 홈(/en) 사이 이동. 순서: ?lang= → 저장된 선택 → 브라우저 언어. 검색 로봇은 옮기지 않습니다.
+(() => {
+  const language = document.documentElement.lang
+  const local = location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)
+  const pageHref = lang => (lang === 'en' ? (local ? 'en.html' : 'en') : (local ? 'index.html' : './')) + location.hash
+
+  function preferredLanguage() {
+    const requested = new URLSearchParams(location.search).get('lang')
+    if (['ko', 'en'].includes(requested)) return requested
+    try {
+      const saved = localStorage.getItem('janas-language')
+      if (['ko', 'en'].includes(saved)) return saved
+    } catch {}
+    return /^ko(?:-|$)/i.test(navigator.language || '') ? 'ko' : 'en'
+  }
+
+  const crawler = /bot|crawl|spider|slurp|lighthouse|google-inspectiontool/i.test(navigator.userAgent)
+  if (language === 'ko' && !crawler && preferredLanguage() === 'en') {
+    location.replace(pageHref('en'))
+    return
+  }
+
+  document.querySelectorAll('[data-lang]').forEach(button => {
+    button.addEventListener('click', () => {
+      const chosen = button.dataset.lang
+      try { localStorage.setItem('janas-language', chosen) } catch {}
+      if (chosen !== language) {
+        let next = pageHref(chosen)
+        // 저장이 막힌 브라우저나 파일로 연 경우에는 ?lang=ko를 붙여 다시 영어로 넘어가지 않게 합니다.
+        if (chosen === 'ko') {
+          let remembered = false
+          try { remembered = localStorage.getItem('janas-language') === chosen } catch {}
+          if (!remembered || location.protocol === 'file:') {
+            next = next.split('#')[0] + '?lang=ko' + location.hash
+          }
+        }
+        location.href = next
+      }
+    })
+  })
+
+  // 파일로 직접 열면 폴더 주소가 폴더 목록을 보여 주므로, 그때만 링크 끝에 index.html을 붙입니다.
+  if (location.protocol === 'file:') {
+    document.querySelectorAll('a[href$="/"]').forEach(link => {
+      if (link.protocol === 'file:') link.setAttribute('href', link.getAttribute('href') + 'index.html')
+    })
+  }
+})()
+
