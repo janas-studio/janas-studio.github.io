@@ -73,29 +73,42 @@ footer a{color:inherit}
 <div class="banner"><h1>Data Deletion</h1></div>
 <main>
 <p>JANAS Studio (자나스 스튜디오)</p>
-<p><b>Last updated: December 10, 2026</b></p>
-<p>Games and apps from <b>JANAS Studio</b> do not require an account, and we do not keep your game data on our own servers. Your data is stored on your device, in your own Apple or Google account, and with the ad and analytics providers listed below. You can delete it yourself using the steps on this page, or ask us to delete it. For full details, see our Privacy Policy (<a href="https://janas-studio.com/privacy/en/">https://janas-studio.com/privacy/en/</a>).</p>
-<h2>1. Data Stored on Your Device</h2>
+<p><b>Last updated: December 24, 2026</b></p>
+<p>Games and apps from <b>JANAS Studio</b> can be used without signing up. Your data is stored on your device, in your own Apple or Google account, and with the ad and analytics providers listed below. BlockOlock (2.0.0 and later) also stores your game account and ranking records on our server (Google Firebase). You can delete it yourself using the steps on this page, or ask us to delete it. For full details, see our Privacy Policy (<a href="https://janas-studio.com/privacy/en/">https://janas-studio.com/privacy/en/</a>).</p>
+<h2>1. Delete Your BlockOlock Account</h2>
+<p>BlockOlock (2.0.0 and later) by JANAS Studio automatically creates a game account the first time you open the App. You can delete the account and the data stored on our server as follows, even if you have never signed in.</p>
+<ul>
+<li>In the App: open BlockOlock, go to Settings &gt; Link Account &gt; Delete account, and confirm.</li>
+<li>If you cannot use the App: email pioneer.janas@gmail.com with the subject "[Account deletion request] BlockOlock" and include your in-game nickname or user ID (shown under Settings &gt; Link Account). After confirming that the account is yours, we will delete it and reply with the result promptly, and within 10 days at the latest.</li>
+<li>Data that is deleted: ranking records, your saved game (best score, daily mission stars, coins and purchase records, and profile decorations), nickname, sign-in information (Google or Apple link, including your email address), and the device value (Android).</li>
+<li>Data that is kept: the account number (converted so that it cannot be recognized) and the time of deletion. We keep these until the service ends so that other devices that used the same account cannot upload the deleted records again.</li>
+<li>Google removes sign-in information from its backup systems within 180 days.</li>
+<li>Deleted accounts cannot be recovered.</li>
+<li>Deleting only the App or logging out does not delete the data on our server. To erase everything, delete your account before you delete the App.</li>
+</ul>
+<h2>2. Data Stored on Your Device</h2>
 <p>Your game progress, settings (sound, vibration, language and so on) and usage records (such as whether you have seen a tutorial) are stored on your device.</p>
 <ul>
-<li>How to delete: delete the App. This data is deleted with it.</li>
+<li>How to delete: delete the App. This data is deleted with it. However, the account key for BlockOlock (2.0.0 and later) may remain in the iOS Keychain or Google Block Store so that you can continue after reinstalling. To delete the data on our server, follow Section 1.</li>
 <li>On Android, if automatic backup (Google backup) is turned on, backed-up data may be restored when you reinstall the App. If you do not want it restored, delete the backup in your device's Google backup settings or in Google Drive's backup management.</li>
 </ul>
-<h2>2. Game Progress on iOS (Game Center and iCloud)</h2>
+<h2>3. Game Progress on iOS (Game Center and iCloud)</h2>
+<p>This applies to games that support saving with Game Center or iCloud. BlockOlock does not use them from version 2.0.0.</p>
 <p>If you are signed in to Game Center or iCloud, your game progress is saved in your Apple account (Game Center "saved games" and iCloud key-value storage).</p>
 <ul>
 <li>How to delete: on your iPhone or iPad, go to Settings &gt; [your name] &gt; iCloud &gt; Manage Storage, choose the game, and delete its data.</li>
 <li>Game Center leaderboards (games with leaderboards): if you are signed in to Game Center, your scores are submitted to the Game Center leaderboard in your Apple account. Sign out of Game Center to stop submitting scores. To delete scores already submitted, you can contact Apple through Data and Privacy at <a href="https://privacy.apple.com">https://privacy.apple.com</a>.</li>
 <li>Menu names may differ slightly depending on your iOS version.</li>
 </ul>
-<h2>3. Game Progress on Android (Google Play Games)</h2>
+<h2>4. Game Progress on Android (Google Play Games)</h2>
+<p>This applies to games that support Google Play Games. BlockOlock does not use it from version 2.0.0.</p>
 <p>If you are signed in to Google Play Games, your game progress is saved in your Google account (Play Games "saved games").</p>
 <ul>
 <li>How to delete: open the Google Play Games app, go to its settings, choose the option to delete your Play Games account and data, and delete the data for the game.</li>
 <li>Google Play Games leaderboards (games with leaderboards): if you are signed in to Play Games, your game scores are submitted to Google Play Games leaderboards. Sign out of Play Games to stop submitting scores, and change your profile visibility or delete game data in the Google Play Games app settings.</li>
 <li>Menu names may differ slightly depending on the app version.</li>
 </ul>
-<h2>4. Ad Data (Google AdMob)</h2>
+<h2>5. Ad Data (Google AdMob)</h2>
 <p>To show ads, the App sends Google AdMob data such as your advertising ID, device information and ad view and click records.</p>
 <ul>
 <li>iOS: turn off app tracking in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
@@ -103,27 +116,27 @@ footer a{color:inherit}
 <li>If you are in the European Economic Area, the UK or Switzerland, you can withdraw consent for ad data in the App under Settings &gt; Privacy options (where available).</li>
 <li>Data stored by Google is handled under Google's Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</li>
 </ul>
-<h2>5. App Settings and Usage Statistics (Google Firebase)</h2>
+<h2>6. App Settings and Usage Statistics (Google Firebase)</h2>
 <p>To receive app settings and analyze usage, the App sends random identifiers (Firebase installation ID and app instance ID) and usage records to Google Firebase. This data is not linked to your name, contact details or other information that identifies you.</p>
 <ul>
 <li>How to delete: delete the App. The identifiers on your device are removed, and new ones are created if you reinstall.</li>
 <li>Automatic deletion: usage events are deleted 2 months after collection, and user-level data 14 months after your last use.</li>
 <li>Crash reports (Firebase Crashlytics, apps that use crash reporting): when the App crashes, crash details, device information and random identifiers are sent, and they are deleted automatically 90 days after collection.</li>
 </ul>
-<h2>6. Ad Measurement Data (Meta)</h2>
+<h2>7. Ad Measurement Data (Meta)</h2>
 <p>Apps that run Meta ads send Meta usage records such as installs, launches and level completions. We do not send Meta your name, contact details or other identifying information.</p>
 <ul>
-<li>Stop sending your advertising ID: turn off app tracking (iOS) or delete your advertising ID (Android) as described in Section 4.</li>
+<li>Stop sending your advertising ID: turn off app tracking (iOS) or delete your advertising ID (Android) as described in Section 5.</li>
 <li>If you have a Meta account: in Facebook or Instagram, go to Settings &gt; Accounts Center &gt; Your information and permissions &gt; Your activity off Meta technologies to review, disconnect or clear activity from apps.</li>
 <li>Data stored by Meta is handled under Meta's Privacy Policy (<a href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a>).</li>
 </ul>
-<h2>7. Support Emails</h2>
+<h2>8. Support Emails</h2>
 <p>If you contact us by email, we keep your message and email address for 1 year after your inquiry is resolved.</p>
 <ul>
 <li>To delete: email us and ask us to delete it, and we will do so promptly.</li>
 </ul>
-<h2>8. Ask Us to Delete Your Data</h2>
-<p>If you have trouble deleting your data or have any questions, contact us at the email address below. Because we do not keep information that identifies you, data stored on your device or in your own Apple or Google account must be deleted using the steps above.</p>
+<h2>9. Ask Us to Delete Your Data</h2>
+<p>If you have trouble deleting your data or have any questions, contact us at the email address below. We will delete data stored on our server (your BlockOlock account in Section 1) and support emails when you ask us. We cannot access data stored on your device or in your own Apple or Google account, so please delete it using the steps above.</p>
 <ul>
 <li>Email: pioneer.janas@gmail.com</li>
 <li>Suggested subject: [Data deletion request] Game name</li>
