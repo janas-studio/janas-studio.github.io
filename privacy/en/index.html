@@ -77,7 +77,7 @@ footer a{color:inherit}
 <p>This Privacy Policy explains how <b>JANAS Studio</b> ("we", "us", or "our") handles information when you use any of our mobile games and apps distributed through the Apple App Store and Google Play (each, an "App"). Not every App offers every feature described here (such as ads, ad measurement, saving progress with Game Center or Google Play Games, Game Center or Google Play Games leaderboards, game accounts and our own leaderboard, linking a Google or Apple account, saving images, receiving app settings, usage analytics, or crash reporting). Each App handles only the information needed for the features it actually provides. You can also check what each App handles in its App Privacy section (App Store) or Data safety section (Google Play). If we add a new feature or third-party service, we will update this policy before it takes effect.</p>
 <p>If you have any questions, please contact us at <b>pioneer.janas@gmail.com</b>.</p>
 <h2>1. Information We Collect</h2>
-<p>You do not need to sign up or sign in to use the App (signing in to Game Center, Google Play Games, Google, or Apple is optional), and we do not ask you to enter your name, phone number, or address. Apps that use game accounts (for example, BlockOlock 2.0.0 and later) automatically create a game account so that you can play without signing in, as described in Section 1.11. If you choose to link a Google or Apple account, we also handle the sign-in information described in Section 1.12, such as your email address.</p>
+<p>You do not need to sign up or sign in to use the App (signing in to Game Center, Google Play Games, Google, or Apple is optional), and we do not ask you to enter your name, phone number, or address. Apps that use game accounts automatically create a game account so that you can play without signing in, as described in Section 1.11. If you choose to link a Google or Apple account, we also handle the sign-in information described in Section 1.12, such as your email address.</p>
 <h3>1.1 Information collected automatically for advertising</h3>
 <p>Apps that display ads show them through <b>Google AdMob</b>. When ads are requested, Google may automatically collect:</p>
 <ul>
@@ -135,7 +135,7 @@ footer a{color:inherit}
 </ul>
 <p>We use this only to find and fix errors and make the App more stable. We do not use it to identify you or for advertising or tracking, and crash reports do not include your name, contact details, or game progress. Test builds under development do not send crash reports.</p>
 <h3>1.11 Game accounts, saved games, and our own leaderboard</h3>
-<p>Apps that use game accounts (for example, <b>BlockOlock 2.0.0 and later</b>) automatically create an account on your device the first time you open the App. There is no sign-up screen. The following information is sent to and stored on our server, which runs on <b>Google Firebase</b> (Cloud Firestore and Cloud Functions) in Seoul, South Korea:</p>
+<p>Apps that use game accounts automatically create an account on your device the first time you open the App. There is no sign-up screen. The following information is sent to and stored on our server, which runs on <b>Google Firebase</b> (Cloud Firestore and Cloud Functions) in Seoul, South Korea:</p>
 <ul>
 <li>An account number (the random account key created by the App, converted with SHA-256) and a masked copy of the account key, used to find your account when you reinstall the App or link an account</li>
 <li>Your in-game nickname and profile decorations</li>
@@ -146,7 +146,6 @@ footer a{color:inherit}
 </ul>
 <p><b>Information other players can see:</b> your nickname, profile decorations, scores, and rank are shown to other players on the App's ranking screen, which is shared by iOS and Android players. Your nickname is random at first and you can change it in the App, so please do not use your real name or contact details as your nickname.</p>
 <p><b>Your account key:</b> the account key is stored on your device and, so that you can continue after reinstalling the App, in the iOS Keychain (including your other devices on the same Apple account if iCloud Keychain is on) or in Google Block Store on Android. Our server never stores the account key as is. Deleting the App does not delete the information on our server, and the account key may also remain. To erase everything, delete your account as described in Section 7 before you delete the App.</p>
-<p>BlockOlock 2.0.0 and later does not use Game Center, iCloud game saves, or Google Play Games (saved games and leaderboards).</p>
 <h3>1.12 Linking a Google or Apple account (optional)</h3>
 <p>In Apps that support it, you can link your game account to a Google or Apple sign-in under <b>Settings &gt; Link Account</b> so that you can continue on another device. When you sign in, <b>Firebase Authentication</b> (Google) handles:</p>
 <ul>
@@ -225,7 +224,7 @@ footer a{color:inherit}
 <p>If you ask us by email about a game account, we may use your nickname or the user ID shown in the App to confirm that the account is yours.</p>
 <p>You can also manage your information directly:</p>
 <ul>
-<li>Delete your game account (BlockOlock 2.0.0 and later) in the App under <b>Settings &gt; Link Account &gt; Delete account</b>. This works even if you have not signed in, and it deletes your ranking records, saved game, nickname, sign-in information, and device value from our server. Only the account number and the time of deletion remain. Deleted accounts cannot be recovered. If you cannot use the App, email us. See Data Deletion (<a href="https://janas-studio.com/data-deletion/en/">https://janas-studio.com/data-deletion/en/</a>) for details.</li>
+<li>Delete your game account (Apps that use game accounts) in the App under <b>Settings &gt; Link Account &gt; Delete account</b>. This works even if you have not signed in, and it deletes your ranking records, saved game, nickname, sign-in information, and device value from our server. Only the account number and the time of deletion remain. Deleted accounts cannot be recovered. If you cannot use the App, email us. See Data Deletion (<a href="https://janas-studio.com/data-deletion/en/">https://janas-studio.com/data-deletion/en/</a>) for details.</li>
 <li>Delete the App to remove information stored on your device.</li>
 <li>Turn off tracking (iOS) or reset or delete your advertising ID (Android) in your device settings (Section 6).</li>
 <li>Manage Game Center saved data in <b>Settings &gt; [your name] &gt; iCloud</b> on your iPhone.</li>
