@@ -48,14 +48,14 @@
   <!-- 서비스 이용약관 한국어판(terms/ko/)·영어판(terms/en/), 2026-12-04 추가. 약관을 고치면 lastmod 갱신. -->
   <url>
     <loc>https://janas-studio.com/terms/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/terms/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/terms/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/terms/ko/"/>
   </url>
   <url>
     <loc>https://janas-studio.com/terms/en/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://janas-studio.com/terms/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://janas-studio.com/terms/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://janas-studio.com/terms/ko/"/>
