@@ -72,12 +72,12 @@ footer a{color:inherit}
 </header>
 <div class="banner"><h1>Privacy Policy</h1></div>
 <main>
-<p><b>Posted: December 24, 2026</b></p>
-<p><b>Effective date: December 31, 2026</b></p>
-<p>This Privacy Policy explains how <b>JANAS Studio</b> ("we", "us", or "our") handles information when you use any of our mobile games and apps distributed through the Apple App Store and Google Play (each, an "App"). Not every App offers every feature described here (such as ads, ad measurement, saving progress with Game Center or Google Play Games, Game Center or Google Play Games leaderboards, game accounts and our own leaderboard, linking a Google or Apple account, saving images, receiving app settings, usage analytics, or crash reporting). Each App handles only the information needed for the features it actually provides. You can also check what each App handles in its App Privacy section (App Store) or Data safety section (Google Play). If we add a new feature or third-party service, we will update this policy before it takes effect.</p>
+<p><b>Posted: December 29, 2026</b></p>
+<p><b>Effective date: January 5, 2027</b></p>
+<p>This Privacy Policy explains how <b>JANAS Studio</b> ("we", "us", or "our") handles information when you use any of our mobile games and apps distributed through the Apple App Store and Google Play (each, an "App"). Not every App offers every feature described here (such as ads, ad measurement, saving progress with Game Center or Google Play Games, Game Center or Google Play Games leaderboards, game accounts and our own leaderboard, linking a Google, Apple, or Facebook account, age range checks, saving images, receiving app settings, usage analytics, or crash reporting). Each App handles only the information needed for the features it actually provides. You can also check what each App handles in its App Privacy section (App Store) or Data safety section (Google Play). If we add a new feature or third-party service, we will update this policy before it takes effect.</p>
 <p>If you have any questions, please contact us at <b>pioneer.janas@gmail.com</b>.</p>
 <h2>1. Information We Collect</h2>
-<p>You do not need to sign up or sign in to use the App (signing in to Game Center, Google Play Games, Google, or Apple is optional), and we do not ask you to enter your name, phone number, or address. Apps that use game accounts automatically create a game account so that you can play without signing in, as described in Section 1.11. If you choose to link a Google or Apple account, we also handle the sign-in information described in Section 1.12, such as your email address.</p>
+<p>You do not need to sign up or sign in to use the App (signing in to Game Center, Google Play Games, Google, Apple, or Facebook is optional), and we do not ask you to enter your name, phone number, or address. Apps that use game accounts automatically create a game account so that you can play without signing in, as described in Section 1.11. If you choose to link a Google, Apple, or Facebook account, we also handle the sign-in information described in Section 1.12, such as your email address.</p>
 <h3>1.1 Information collected automatically for advertising</h3>
 <p>Apps that display ads show them through <b>Google AdMob</b>. When ads are requested, Google may automatically collect:</p>
 <ul>
@@ -135,7 +135,8 @@ footer a{color:inherit}
 </ul>
 <p>We use this only to find and fix errors and make the App more stable. We do not use it to identify you or for advertising or tracking, and crash reports do not include your name, contact details, or game progress. Test builds under development do not send crash reports.</p>
 <h3>1.11 Game accounts, saved games, and our own leaderboard</h3>
-<p>Apps that use game accounts automatically create an account on your device the first time you open the App. There is no sign-up screen. The following information is sent to and stored on our server, which runs on <b>Google Firebase</b> (Cloud Firestore and Cloud Functions) in Seoul, South Korea:</p>
+<p>Apps that use game accounts automatically create an account the first time you open the App. There is no sign-up screen. Depending on the App, the following information is sent to and stored on our server, which runs on <b>Google Firebase</b> (Cloud Firestore and Cloud Functions) in Seoul, South Korea.</p>
+<p><b>Apps that create the account on your device:</b></p>
 <ul>
 <li>An account number (the random account key created by the App, converted with SHA-256) and a masked copy of the account key, used to find your account when you reinstall the App or link an account</li>
 <li>Your in-game nickname and profile decorations</li>
@@ -144,28 +145,48 @@ footer a{color:inherit}
 <li>Your platform (iOS or Android), the times when records were saved or changed, and a hash of a random value that tells which device is currently using the account</li>
 <li>On Android only, a hash of a device value (Android ID), used to find your account when you reinstall the App</li>
 </ul>
-<p><b>Information other players can see:</b> your nickname, profile decorations, scores, and rank are shown to other players on the App's ranking screen, which is shared by iOS and Android players. Your nickname is random at first and you can change it in the App, so please do not use your real name or contact details as your nickname.</p>
-<p><b>Your account key:</b> the account key is stored on your device and, so that you can continue after reinstalling the App, in the iOS Keychain (including your other devices on the same Apple account if iCloud Keychain is on) or in Google Block Store on Android. Our server never stores the account key as is. Deleting the App does not delete the information on our server, and the account key may also remain. To erase everything, delete your account as described in Section 7 before you delete the App.</p>
-<h3>1.12 Linking a Google or Apple account (optional)</h3>
-<p>In Apps that support it, you can link your game account to a Google or Apple sign-in under <b>Settings &gt; Link Account</b> so that you can continue on another device. When you sign in, <b>Firebase Authentication</b> (Google) handles:</p>
+<p><b>Apps that use a Firebase Authentication guest account:</b></p>
 <ul>
-<li>A sign-in ID, which service you used (Google or Apple), and when you linked it</li>
-<li>For Google sign-in, your email address; your name and profile picture address may also be stored</li>
+<li>An account number (a random number created by Firebase Authentication) and the user ID shown in the App</li>
+<li>A random save key, used to find your saved game</li>
+<li>Your in-game nickname, profile decorations, and profile country</li>
+<li>Your game progress (such as level, number of items, and attendance and daily mission records)</li>
+<li>Your platform (iOS or Android), how you are signed in (guest, Google, Apple, or Facebook), and the times when records were saved</li>
+<li>On Android only, a SHA-256 hash of a device value (Android ID), used to find your saved game when you reinstall the App</li>
+<li>Your IP address and device information (user agent), handled by Firebase Authentication</li>
+</ul>
+<p><b>Apps with ranking competitions held over set periods, where players are placed in ranking groups:</b></p>
+<ul>
+<li>Your account number, nickname, profile decorations, and profile country</li>
+<li>Your score, rank, and tier for each period, when you earned your score, and when you were last active</li>
+<li>Your level, records of levels you clear (such as matches made, time taken, and item use), which are used to calculate your score and a skill value, and rewards you have received</li>
+</ul>
+<p><b>Information other players can see:</b> your nickname, profile decorations, scores, and rank are shown to other players on the App's ranking screen, which is shared by iOS and Android players. In Apps with ranking competitions held over set periods, your profile country and whether you were recently active are also shown to players in the same ranking group. Your profile country is first set from your device's region setting, not from your location, and you can change it in the App. Your nickname is random at first and you can change it in the App, so please do not use your real name or contact details as your nickname.</p>
+<p><b>Your account key:</b> the account key (including the save key used to find your saved game) is stored on your device and, so that you can continue after reinstalling the App, in the iOS Keychain (including your other devices on the same Apple account if iCloud Keychain is on) or in Google Block Store on Android (it may be carried over to another device on the same Google account if Google backup is on). The key is a random value unrelated to your name or contact details. Depending on the App, our server stores the account key only as a SHA-256 hash or masked copy, or stores the random save key so that it can find your saved game. Deleting the App does not delete the information on our server, and the account key may also remain. To erase everything, delete your account as described in Section 7 before you delete the App.</p>
+<h3>1.12 Linking a Google, Apple, or Facebook account (optional)</h3>
+<p>In Apps that support it, you can link your game account to a Google, Apple, or Facebook sign-in under <b>Settings &gt; Link Account</b> (called Account Link in some Apps) so that you can continue on another device. When you sign in, <b>Firebase Authentication</b> (Google) handles:</p>
+<ul>
+<li>A sign-in ID, which service you used (Google, Apple, or Facebook), and when you linked it</li>
+<li>For Google or Facebook sign-in, your email address; your name and profile picture address may also be stored</li>
 <li>For Apple sign-in, no email address is stored</li>
 <li>Your IP address and device information (user agent) when you sign in</li>
 </ul>
+<p>Facebook sign-in is confirmed by Meta through the Facebook SDK included in the App.</p>
 <p>We use this only to link your account and let you continue playing. We do not use it for advertising or tracking, and we do not show it to other players. You can play the whole game without linking an account.</p>
 <h3>1.13 Preventing fake requests with Firebase App Check</h3>
-<p>Apps that use our server use <b>Firebase App Check</b> to confirm that requests come from the genuine App. When the App contacts our server, information that proves the App and device are genuine is checked through Apple (App Attest and DeviceCheck) on iOS or Google (Play Integrity) on Android, and your IP address is processed to handle the request. We use this only to block fake requests, and not to identify you or for advertising or tracking.</p>
+<p>Some Apps that use our server use <b>Firebase App Check</b> to confirm that requests come from the genuine App. When such an App contacts our server, information that proves the App and device are genuine is checked through Apple (App Attest and DeviceCheck) on iOS or Google (Play Integrity) on Android, and your IP address is processed to handle the request. We use this only to block fake requests, and not to identify you or for advertising or tracking.</p>
+<h3>1.14 Age range checks</h3>
+<p>In regions where the law requires it, Apps with age range checks ask Apple (Declared Age Range) or Google (Play Age Signals) for your age range when the App starts. We receive only an age range and whether it was shared, not your date of birth. We use it only for the legally required check while the App is running. We do not store it on your device or our server, use it for advertising, analytics, or personalization, or share it with anyone.</p>
 <h2>2. How We Use Information</h2>
 <p>We use the information described above to:</p>
 <ul>
 <li>Show ads, provide personalized ads where you have allowed it, measure ad performance, and prevent fraud</li>
 <li>Save your game progress and let you continue on another device (Apps that support Game Center and iCloud, or Google Play Games)</li>
 <li>Submit your scores to Game Center or Google Play Games leaderboards and show rankings with other players (Apps that support these leaderboards)</li>
-<li>Create and run your game account, save your game, find your account when you reinstall the App, keep nicknames unique, and show our own leaderboard (Apps that use game accounts)</li>
-<li>Link your game account to your Google or Apple sign-in if you choose to, so you can continue on another device</li>
+<li>Create and run your game account, save your game, find your account when you reinstall the App, keep nicknames unique, show our own leaderboard, and run ranking competitions (Apps that use game accounts)</li>
+<li>Link your game account to your Google, Apple, or Facebook sign-in if you choose to, so you can continue on another device</li>
 <li>Block fake requests to our server (Apps that use Firebase App Check)</li>
+<li>Comply with age verification laws in regions that have them (Apps with age range checks)</li>
 <li>Find and fix crashes and errors to make the App more stable (Apps that use Firebase Crashlytics)</li>
 <li>Respond to your inquiries and fix problems</li>
 <li>Deliver app settings such as update and new-content notices (Apps that use Firebase)</li>
@@ -181,17 +202,20 @@ footer a{color:inherit}
 <li><b>Firebase Remote Config</b><ul><li>Provider: Google LLC</li><li>Purpose: Delivering app settings and update notices</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
 <li><b>Google Analytics for Firebase</b><ul><li>Provider: Google LLC</li><li>Purpose: Usage analytics to improve the App</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
 <li><b>Firebase Crashlytics</b><ul><li>Provider: Google LLC</li><li>Purpose: Crash reporting to find and fix errors</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
-<li><b>Cloud Firestore and Cloud Functions for Firebase</b><ul><li>Provider: Google LLC</li><li>Purpose: Storing and processing game accounts, saved games, and our own leaderboard</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
-<li><b>Firebase Authentication and Google sign-in</b><ul><li>Provider: Google LLC</li><li>Purpose: Confirming your sign-in when you link an account</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
+<li><b>Cloud Firestore and Cloud Functions for Firebase</b><ul><li>Provider: Google LLC</li><li>Purpose: Storing and processing game accounts, saved games, our own leaderboard, and ranking competitions</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
+<li><b>Firebase Authentication and Google sign-in</b><ul><li>Provider: Google LLC</li><li>Purpose: Creating guest accounts, and confirming your sign-in when you link an account</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
 <li><b>Firebase App Check and Play Integrity</b><ul><li>Provider: Google LLC</li><li>Purpose: Confirming that requests come from the genuine App</li><li>Privacy policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li></ul></li>
 <li><b>Sign in with Apple, App Attest, and DeviceCheck</b><ul><li>Provider: Apple Inc.</li><li>Purpose: Confirming your sign-in when you link an account, and that requests come from the genuine App</li><li>Privacy policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li></ul></li>
+<li><b>Declared Age Range</b><ul><li>Provider: Apple Inc.</li><li>Purpose: Providing your age range where the law requires it (iOS)</li><li>Privacy policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li></ul></li>
+<li><b>Play Age Signals</b><ul><li>Provider: Google LLC</li><li>Purpose: Providing your age range where the law requires it (Android)</li><li>Privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li></ul></li>
+<li><b>Facebook Login</b><ul><li>Provider: Meta Platforms, Inc.</li><li>Purpose: Confirming your sign-in when you link an account</li><li>Privacy policy: <a href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a></li></ul></li>
 <li><b>Meta SDK (App Events)</b><ul><li>Provider: Meta Platforms, Inc.</li><li>Purpose: Measuring and optimizing our ads on Facebook and Instagram</li><li>Privacy policy: <a href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a></li></ul></li>
 </ul>
 <p>You can learn how Google uses information from apps that use its services at <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 <p>You can learn how Meta uses information at <a href="https://www.facebook.com/privacy/policy/">https://www.facebook.com/privacy/policy/</a>. If you have a Facebook or Instagram account, you can disconnect information sent by apps from your account under "Your activity off Meta technologies" in your account settings.</p>
 <h2>4. International Data Transfers</h2>
-<p>Google, Apple, and Meta may process information on servers located in the United States and other countries. These transfers occur over the network while you use the App (for example, when an ad is loaded, when progress is saved or a score is submitted, when app settings are received, when usage information collected on your device is sent periodically, when a crash report is sent, when you sign in to link an account, or when the App contacts our server), and are protected by the safeguards described in each provider's privacy policy.</p>
-<p>Game accounts, saved games, and our own leaderboard (Section 1.11) are stored on Google servers in Seoul, South Korea. If you use the App outside South Korea, this information is transferred to South Korea. Firebase Authentication (Section 1.12) processes sign-in information in the United States.</p>
+<p>Google, Apple, and Meta may process information on servers located in the United States and other countries. These transfers occur over the network while you use the App (for example, when an ad is loaded, when progress is saved or a score is submitted, when app settings are received, when usage information collected on your device is sent periodically, when a crash report is sent, when a guest account is created, when you sign in to link an account, or when the App contacts our server), and are protected by the safeguards described in each provider's privacy policy.</p>
+<p>Game accounts, saved games, our own leaderboard, and ranking competition records (Section 1.11) are stored on Google servers in Seoul, South Korea. If you use the App outside South Korea, this information is transferred to South Korea. Firebase Authentication (Sections 1.11 and 1.12) processes guest account and sign-in information in the United States.</p>
 <h2>5. Data Retention</h2>
 <ul>
 <li><b>Advertising information</b><ul><li>Retention: As described in Google's privacy policy</li></ul></li>
@@ -199,9 +223,11 @@ footer a{color:inherit}
 <li><b>Game Center leaderboard scores</b><ul><li>Retention: As described in Apple's privacy policy</li></ul></li>
 <li><b>Google Play Games progress</b><ul><li>Retention: As described in Google's privacy policy; you can delete it in the Google Play Games app settings</li></ul></li>
 <li><b>Google Play Games leaderboard scores</b><ul><li>Retention: As described in Google's privacy policy</li></ul></li>
-<li><b>Game account, saved games, and our own leaderboard</b><ul><li>Retention: Until you delete your account or ask us to delete it (deleting only the App does not delete it from our server)</li></ul></li>
-<li><b>Account deletion record (account number and time of deletion)</b><ul><li>Retention: Until the service ends. It stops other devices that used the same account from uploading deleted records again, and does not include your nickname, scores, or sign-in information</li></ul></li>
+<li><b>Game account, saved games, our own leaderboard, and ranking competition records</b><ul><li>Retention: Until you delete your account or ask us to delete it (deleting only the App does not delete it from our server)</li></ul></li>
+<li><b>Past ranking records after you delete your account (Apps with ranking competitions held over set periods)</b><ul><li>Retention: Only the account number, the score, and when the score was earned are kept until the service ends, so that other players' past ranks do not change. Your nickname, profile decorations, and profile country are erased when you delete your account</li></ul></li>
+<li><b>Account deletion record (account number and time of deletion)</b><ul><li>Retention: Depending on the App, either (1) a SHA-256 hash of the account number is kept for 24 hours and then automatically deleted, so that records are not created again while the account is being deleted, or (2) the record is kept until the service ends. In case (2), it stops other devices that used the same account from uploading deleted records again, and does not include your nickname, scores, or sign-in information</li></ul></li>
 <li><b>Account linking information (Firebase Authentication)</b><ul><li>Retention: Until you delete your account. Google removes it from its backup systems within 180 days after deletion, and keeps the IP address used to sign in for a few weeks</li></ul></li>
+<li><b>Age range</b><ul><li>Retention: Not stored; it is gone when you close the App</li></ul></li>
 <li><b>App and device checks (Firebase App Check)</b><ul><li>Retention: Not retained by Firebase App Check; otherwise as described in Apple's and Google's privacy policies</li></ul></li>
 <li><b>Email inquiries</b><ul><li>Retention: Deleted within 1 year after your inquiry is resolved</li></ul></li>
 <li><b>App settings information (Firebase)</b><ul><li>Retention: As described in Google's privacy policy</li></ul></li>
@@ -224,7 +250,7 @@ footer a{color:inherit}
 <p>If you ask us by email about a game account, we may use your nickname or the user ID shown in the App to confirm that the account is yours.</p>
 <p>You can also manage your information directly:</p>
 <ul>
-<li>Delete your game account (Apps that use game accounts) in the App under <b>Settings &gt; Link Account &gt; Delete account</b>. This works even if you have not signed in, and it deletes your ranking records, saved game, nickname, sign-in information, and device value from our server. Only the account number and the time of deletion remain. Deleted accounts cannot be recovered. If you cannot use the App, email us. See Data Deletion (<a href="https://janas-studio.com/data-deletion/en/">https://janas-studio.com/data-deletion/en/</a>) for details.</li>
+<li>Delete your game account (Apps that use game accounts) in the App under <b>Settings &gt; Link Account &gt; Delete account</b>. This works even if you have not signed in, and it deletes your ranking records, saved game, nickname, sign-in information, and the device value of the device you use to delete it from our server. Only the account deletion record and past ranking records described in Section 5 remain. If you also used the account on another Android device, the hashed device value of that device and a save key pointing to the deleted game may remain; they do not include your nickname, game progress, or sign-in information. Deleted accounts cannot be recovered. If you cannot use the App, email us. See Data Deletion (<a href="https://janas-studio.com/data-deletion/en/">https://janas-studio.com/data-deletion/en/</a>) for details.</li>
 <li>Delete the App to remove information stored on your device.</li>
 <li>Turn off tracking (iOS) or reset or delete your advertising ID (Android) in your device settings (Section 6).</li>
 <li>Manage Game Center saved data in <b>Settings &gt; [your name] &gt; iCloud</b> on your iPhone.</li>
@@ -237,7 +263,7 @@ footer a{color:inherit}
 <h2>8. Children's Privacy</h2>
 <p>The App is suitable for all ages but is not directed primarily at children. We do not knowingly collect personal information from children under 13 (or the minimum age required in your country, such as 14 in Korea or 16 in some EU countries). If you believe a child has provided personal information, please contact us and we will delete it.</p>
 <h2>9. Security</h2>
-<p>Game accounts, saved games, and our own leaderboard are stored on Google Firebase servers and are encrypted in transit and at rest. We do not store account keys as is, the database cannot be accessed directly from the App or from outside, and our server only handles requests from the genuine App (Firebase App Check). Email inquiries are handled only in a secured email account and deleted once they are no longer needed.</p>
+<p>Game accounts, saved games, our own leaderboard, and ranking competition records are stored on Google Firebase servers and are encrypted in transit and at rest. Depending on the App, either the database cannot be accessed directly and our server only handles requests from the genuine App (Firebase App Check), or database security rules allow access only with the account itself or a hard-to-guess random save key, and only our server can write ranking records. Email inquiries are handled only in a secured email account and deleted once they are no longer needed.</p>
 <h2>10. Changes to This Privacy Policy</h2>
 <p>We may update this Privacy Policy from time to time. We will post any changes on this page at least 7 days before they take effect, or at least 30 days in advance for significant changes affecting your rights.</p>
 <h2>11. Contact Us</h2>
