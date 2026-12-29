@@ -1,6 +1,6 @@
 <!doctype html>
-<!-- 영어 홈(주소 /en). 한국어 홈 index.html과 짝이므로 구조·문구를 고치면 두 파일을 함께 고칩니다(2026-12-22부터 직접 관리). -->
-<html lang="en">
+<!-- 영어 홈(주소 /en). 한국어 홈 index.html과 짝이므로 구조·문구를 고치면 두 파일을 함께 고칩니다(2026-12-22부터 직접 관리). 게임 소개는 glee/en/·blockolock/en/ 페이지. -->
+<html lang="en" data-page="" data-root="./">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -64,26 +64,22 @@
 </script>
 <title>JANAS Studio | Little puzzles, brighter days</title>
 <meta name="description" content="JANAS Studio brings a little joy to your day with puzzles. Discover cute gem artwork and the stories inside our games.">
-<link rel="stylesheet" href="home.css">
-<script defer src="locale.js?v=two-games"></script>
-<script defer src="home.js"></script>
-<noscript><style>
-  main #games[hidden], main .gameContent[hidden] { display:block !important; }
-  .langs, #peek { display:none; }
-  .gameContent { margin-bottom:3rem; }
-</style></noscript>
+<link rel="stylesheet" href="home.css?v=pages">
+<script defer src="locale.js?v=pages"></script>
+<script defer src="home.js?v=pages"></script>
+<noscript><style>.langs { display:none; }</style></noscript>
 </head>
 <body>
   <header>
     <div class="wrap top">
-      <a href="#studio" class="brand" aria-label="JANAS Studio home">
+      <a href="en" class="brand" aria-label="JANAS Studio home">
         <img src="company-character.webp" width="489" height="512" alt="">
         <img src="company-logo.webp" width="1000" height="334" alt="JANAS Studio">
       </a>
       <nav aria-label="Main navigation">
-        <a href="#studio" aria-current="page">Studio</a>
-        <a href="#glee" class="gameLink">Glee Coloring</a>
-        <a href="#block" class="gameLink">BlockOlock</a>
+        <a href="en" aria-current="page">Studio</a>
+        <a href="glee/en/" class="gameLink">Glee Coloring</a>
+        <a href="blockolock/en/" class="gameLink">BlockOlock</a>
       </nav>
       <noscript><a href="index.html?lang=ko">한국어</a></noscript>
       <div class="langs" role="group" aria-label="Language">
@@ -95,7 +91,7 @@
   </header>
 
   <main>
-    <div id="studio" tabindex="-1">
+    <div id="studio">
 
       <section class="hero">
         <div class="wrap heroBody">
@@ -103,15 +99,15 @@
             <div class="introNote">SMALL PUZZLES. BIG SMILES.</div>
             <h1><span>Little puzzles,</span><br><em>brighter days.</em></h1>
             <p><span>Joy, one piece at a time. </span><br><span>At JANAS Studio, we bring </span><br><span>little moments of joy to your day.</span></p>
-            <a class="cta" href="#glee">
+            <a class="cta" href="glee/en/">
               <span>Explore games</span>
             </a>
           </div>
           <div class="keyart">
-            <a href="#glee" class="print first" aria-label="Glee Coloring">
+            <a href="glee/en/" class="print first" aria-label="Glee Coloring">
               <img src="hero-kitten.webp" width="1000" height="1250" fetchpriority="high" alt="">
             </a>
-            <a href="#block" class="print next" aria-label="BlockOlock">
+            <a href="blockolock/en/" class="print next" aria-label="BlockOlock">
               <div aria-hidden="true" class="evening">
                 <div class="cloud c1"></div>
                 <div class="cloud c2"></div>
@@ -147,138 +143,6 @@
         </div>
       </section>
     </div>
-
-    <section id="games" class="wrap games" tabindex="-1" hidden>
-      <div class="gameHead">
-        <div>
-          <div class="eyeline">OUR GAMES</div>
-          <h2>A little joy at your fingertips</h2>
-        </div>
-      </div>
-      <div id="glee" class="gameContent" role="region" aria-label="Glee Coloring" tabindex="-1" hidden>
-
-        <article class="feature glee">
-          <div class="copy">
-            <img class="gleeLogo" src="game-title.webp" width="1000" height="500" loading="lazy" alt="Glee Coloring">
-            <h3><span>Collect gems.</span><span>Create your own art.</span></h3>
-            <p><span>Place each gem to reveal a colorful picture. </span><br><span>Save your favorites in your own collection.</span></p>
-            <div class="stores">
-              <a class="apple" target="_blank" rel="noopener noreferrer" href="https://apps.apple.com/us/app/glee-coloring/id6822647910">
-                <img src="badges/app-store-en.svg" loading="lazy" alt="Download on the App Store">
-              </a>
-              <a href="https://play.google.com/store/apps/details?id=com.janasstudio.glee.coloring" rel="noopener noreferrer" target="_blank">
-                <img src="badges/google-play-en.png" loading="lazy" alt="Get it on Google Play">
-              </a>
-            </div>
-            <a class="legal" id="legal-link" href="glee/legal/en/" target="_blank" rel="noopener noreferrer">Legal &amp; Licenses</a>
-          </div>
-          <div class="art">
-            <figure class="gemArtwork">
-              <div class="gemBoard">
-                <img src="glee/pattern-2-33.png" width="1008" height="1260" loading="lazy" alt="Gem mosaic of a smiling orange and white puppy">
-              </div>
-              <div class="gemPalette" aria-hidden="true">
-                <img src="glee/palette/green-05.svg" width="38" height="38" alt="" loading="lazy">
-                <img src="glee/palette/neutral-01.svg" width="38" height="38" alt="" loading="lazy">
-                <img src="glee/palette/yellow-01.svg" width="38" height="38" alt="" loading="lazy">
-                <img src="glee/palette/yellow-04.svg" width="38" height="38" alt="" loading="lazy">
-                <img src="glee/palette/yellow-05.svg" width="38" height="38" alt="" loading="lazy">
-                <img src="glee/palette/red-03.svg" width="38" height="38" alt="" loading="lazy">
-                <img src="glee/palette/red-04.svg" width="38" height="38" alt="" loading="lazy">
-              </div>
-              <figcaption>Patterns 2-33</figcaption>
-            </figure>
-          </div>
-        </article>
-        <div class="shots" id="screens">
-          <h3>In the game</h3>
-          <div class="film" id="track">
-            <button type="button" aria-haspopup="dialog"><img src="screen-en-001.webp" alt="Collect gems" loading="lazy" decoding="async" width="1200" height="2607"></button>
-            <button type="button" aria-haspopup="dialog"><img src="screen-en-002.webp" alt="Cute designs" loading="lazy" decoding="async" width="1200" height="2607"></button>
-            <button type="button" aria-haspopup="dialog"><img src="screen-en-003.webp" alt="Start with a sparkle" loading="lazy" decoding="async" width="1200" height="2607"></button>
-            <button type="button" aria-haspopup="dialog"><img src="screen-en-004.webp" alt="Save your art" loading="lazy" decoding="async" width="1200" height="2607"></button>
-            <button type="button" aria-haspopup="dialog"><img src="screen-en-005.webp" alt="Your own collection" loading="lazy" decoding="async" width="1200" height="2607"></button>
-          </div>
-        </div>
-
-        <section id="gallery">
-          <div class="wrap">
-            <div class="galleryHead">
-              <div>
-                <div class="eyeline">GALLERY</div>
-                <h2>A little cuteness in every gem.</h2>
-              </div>
-              <span>ARTWORK BY ARIEL</span>
-            </div>
-            <div class="pieces" id="artworks">
-              <button type="button" data-full="duck.png" aria-haspopup="dialog"><img src="duck.webp" alt="Little yellow duck" width="1000" height="1250" loading="lazy" decoding="async"><span aria-hidden="true">Little yellow duck</span></button>
-              <button type="button" data-full="cat.png" aria-haspopup="dialog"><img src="cat.webp" alt="Crowned cat" width="1000" height="1250" loading="lazy" decoding="async"><span aria-hidden="true">Crowned cat</span></button>
-              <button type="button" data-full="ghost.png" aria-haspopup="dialog"><img src="ghost.webp" alt="Crowned ghost" width="1000" height="1250" loading="lazy" decoding="async"><span aria-hidden="true">Crowned ghost</span></button>
-              <button type="button" data-full="unicorn.png" aria-haspopup="dialog"><img src="unicorn.webp" alt="Dreamy unicorn" width="1000" height="1250" loading="lazy" decoding="async"><span aria-hidden="true">Dreamy unicorn</span></button>
-            </div>
-          </div>
-        </section>
-      </div>
-      <div id="block" class="gameContent" role="region" aria-label="BlockOlock" tabindex="-1" hidden>
-
-        <article class="feature block">
-          <div class="copy">
-            <img class="bobLogo" src="blockolock/title.png" width="1068" height="225" loading="lazy" alt="BlockOlock">
-            <h3><span>Place your blocks.</span><span>Keep the combo going!</span></h3>
-            <p><span>Fill a row, column or square to clear the board. </span><br><span>Chase a new high score or try a daily mission.</span></p>
-            <!-- 스토어 배지: BlockOlock 2.0.0 출시(2026-12-29) 뒤 Glee Coloring과 같은 모양으로 넣음 -->
-            <div class="stores">
-              <a class="apple" target="_blank" rel="noopener noreferrer" href="https://apps.apple.com/us/app/blockolock/id1492942428">
-                <img src="badges/app-store-en.svg" loading="lazy" alt="Download on the App Store">
-              </a>
-              <a href="https://play.google.com/store/apps/details?id=com.janasstudio.blockolock" rel="noopener noreferrer" target="_blank">
-                <img src="badges/google-play-en.png" loading="lazy" alt="Get it on Google Play">
-              </a>
-            </div>
-            <button class="cta" type="button" id="peek" aria-controls="block-shots"><span>See game screens</span></button>
-          </div>
-          <div class="art">
-            <div class="puzzle" role="img" aria-label="BlockOlock">
-              <div class="grid9">
-                <i class="tile-teal"></i><i class="tile-teal"></i><i class="tile-teal"></i><i class="tile-teal"></i><i></i><i></i><i></i><i class="tile-sky"></i><i class="tile-sky"></i>
-                <i class="tile-purple"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="tile-sky"></i><i class="tile-sky"></i>
-                <i class="tile-purple"></i><i></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i></i><i class="tile-lime"></i>
-                <i class="tile-purple"></i><i></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i></i><i class="tile-lime"></i>
-                <i></i><i></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i></i><i class="tile-lime"></i>
-                <i class="tile-orange"></i><i class="tile-orange"></i><i></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i class="tile-raspberry"></i><i></i><i></i><i></i>
-                <i class="tile-orange"></i><i></i><i></i><i></i><i class="tile-raspberry"></i><i></i><i></i><i class="tile-teal"></i><i class="tile-teal"></i>
-                <i></i><i></i><i class="tile-lime"></i><i class="tile-lime"></i><i></i><i></i><i></i><i></i><i class="tile-teal"></i>
-                <i></i><i></i><i class="tile-lime"></i><i class="tile-lime"></i><i></i><i class="tile-purple"></i><i class="tile-purple"></i><i class="tile-purple"></i><i></i>
-              </div>
-              <div class="rack">
-                <div>
-                  <i class="tile-orange"></i><i class="tile-orange"></i><i class="tile-orange"></i>
-                  <i></i><i></i><i class="tile-orange"></i>
-                </div>
-                <div>
-                  <i class="tile-teal"></i><i class="tile-teal"></i><i></i>
-                  <i></i><i class="tile-teal"></i><i class="tile-teal"></i>
-                </div>
-                <div>
-                  <i class="tile-purple"></i><i class="tile-purple"></i><i class="tile-purple"></i>
-                  <i></i><i></i><i></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </article>
-        <div class="shots" id="block-shots">
-          <h3>In the game</h3>
-          <div class="film">
-            <button type="button" aria-haspopup="dialog"><img src="blockolock/screen-en-001.webp" alt="250,000 points" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="blockolock/screen-en-002.webp" alt="Kitty Hide-and-Seek" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="blockolock/screen-en-003.webp" alt="Fever Mode" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="blockolock/screen-en-004.webp" alt="Play with Siki" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="blockolock/screen-en-005.webp" alt="Hop to the Moon!" loading="lazy" decoding="async" width="720" height="1564"></button>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer>
@@ -306,9 +170,5 @@
     </div>
   </footer>
 
-  <dialog id="viewer">
-    <button type="button" class="close" aria-label="Close image">×</button>
-    <img alt="">
-  </dialog>
 </body>
 </html>
