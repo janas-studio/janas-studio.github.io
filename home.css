@@ -254,6 +254,8 @@ footer a:hover { color:#65ebca; }
 
 /* BlockOlock */
 .block .art{background:#262531}
+/* 스토어 배지 바로 아래의 ‘게임 화면 살펴보기’ 버튼: 배지 줄에 아래 여백이 있어 버튼의 위 여백을 줄임 */
+.block .copy .stores+.cta{margin-top:4px}
 .puzzle{width:min(67%,374px);display:flex;flex-direction:column;gap:1.6em;container-type:inline-size}
 .grid9,.rack>div{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:.57cqw}
 .grid9{background:#171720;padding:1.65cqw;border-radius:4.2cqw;outline:1px solid #454355}
@@ -269,7 +271,7 @@ footer a:hover { color:#65ebca; }
 @media(max-width:700px){.block .art{background:none;padding:30px 0 27px}
 .puzzle{width:min(85%,355px);gap:18px}
 .block .copy{padding-top:19px}
-.block .copy .cta{margin-top:17px}
+.block .copy .stores+.cta{margin-top:8px}
 }
 .tile-teal { background-image: url("blockolock/teal.png"); }
 .tile-purple { background-image: url("blockolock/purple.png"); }
