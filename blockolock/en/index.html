@@ -58,9 +58,9 @@
 </script>
 <title>BlockOlock | Block puzzle by JANAS Studio</title>
 <meta name="description" content="Fill a row, column or square to clear the board and keep the combo going in BlockOlock. Try a daily mission or chase a new high score. On the App Store and Google Play.">
-<link rel="stylesheet" href="../../home.css?v=pages">
+<link rel="stylesheet" href="../../home.css?v=swipe">
 <script defer src="../../locale.js?v=pages"></script>
-<script defer src="../../home.js?v=pages"></script>
+<script defer src="../../home.js?v=swipe"></script>
 <noscript><style>.langs, #peek { display:none; }</style></noscript>
 </head>
 <body>
@@ -179,9 +179,13 @@
     </div>
   </footer>
 
+  <!-- 이미지 확대 창: 좌우로 밀거나 화살표로 넘깁니다. 그림은 home.js가 누른 묶음에서 채웁니다. -->
   <dialog id="viewer">
+    <div class="slides"></div>
+    <button type="button" class="step prev" aria-label="Previous image"></button>
+    <button type="button" class="step next" aria-label="Next image"></button>
+    <div class="count" aria-live="polite"></div>
     <button type="button" class="close" aria-label="Close image">×</button>
-    <img alt="">
   </dialog>
 </body>
 </html>

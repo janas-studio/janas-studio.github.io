@@ -120,10 +120,24 @@ html[lang=en] .gameHead h2 { font-size:clamp(24px,2.6vw,38px); }
 .pieces { display:grid; grid-template-columns:repeat(4,1fr); gap:2%; }
 .pieces button { font-size:17px; font-weight:690; }
 .pieces img { margin-bottom:14px; }
-dialog { padding:0; background:none; overflow:visible; border:none; max-width:90vw; }
+/* 이미지 확대 창: 화면 전체를 덮고, 그림이 한 장씩 좌우로 넘어갑니다. */
+dialog { padding:0; background:none; border:none; overflow:hidden; width:100%; height:100%; max-width:100%; max-height:100%; color:white; }
 dialog::backdrop { background:#10111be6; backdrop-filter:blur(6px); }
-dialog img { max-height:83vh; max-height:83dvh; max-width:90vw; border-radius:16px; }
-.close { width:42px; height:42px; font-size:30px; border-radius:50%; background:white; color:#23242b; position:absolute; right:-12px; top:-17px; line-height:1; }
+.slides { display:flex; height:100%; overflow:auto hidden; scroll-snap-type:x mandatory; overscroll-behavior:contain; touch-action:pan-x pinch-zoom; scrollbar-width:none; outline:none; }
+.slides::-webkit-scrollbar { display:none; }
+.slide { flex:0 0 100%; display:grid; place-items:center; scroll-snap-align:center; scroll-snap-stop:always; }
+.slide img { width:auto; height:auto; max-height:83vh; max-height:min(83dvh,100dvh - 84px); max-width:90vw; border-radius:16px; }
+.close { width:42px; height:42px; font-size:30px; border-radius:50%; background:white; color:#23242b; position:absolute; right:14px; top:12px; line-height:1; z-index:1; }
+.step { position:absolute; top:50%; translate:0 -50%; width:52px; height:52px; border-radius:50%; background:#ffffff26; display:grid; place-items:center; }
+.step:hover { background:#ffffff47; }
+.step::before { content:""; width:13px; height:13px; border:solid white; border-width:3px 3px 0 0; rotate:45deg; margin-right:5px; }
+.prev { left:max(14px,calc(50% - 400px)); }
+.next { right:max(14px,calc(50% - 400px)); }
+.prev::before { rotate:-135deg; margin:0 0 0 5px; }
+.step:disabled { visibility:hidden; }
+.count { position:absolute; bottom:max(10px,2.4dvh); left:50%; translate:-50% 0; font-size:15px; font-weight:650; color:#d9d7e2; }
+/* 손가락으로 쓰는 기기는 밀어서 넘기므로 화살표를 숨깁니다. */
+@media (pointer:coarse) { .step { display:none; } }
 
 /* Footer */
 footer { background:#191a21; padding:46px 0 22px; }
