@@ -5,21 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preload" href="../../fonts/janas-sans.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="../../fonts/Jalnan.ttf" as="font" type="font/ttf" crossorigin>
 <meta name="theme-color" content="#23242B">
-<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
-<link rel="icon" type="image/png" href="../../favicon.png">
-<link rel="apple-touch-icon" href="../../favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JANAS Studio">
 <meta property="og:url" content="https://janas-studio.com/blockolock/en/">
 <meta property="og:title" content="BlockOlock | Block puzzle by JANAS Studio">
 <meta property="og:description" content="Fill a row, column or square to clear the board and keep the combo going in BlockOlock. Try a daily mission or chase a new high score. On the App Store and Google Play.">
-<meta property="og:image" content="https://janas-studio.com/blockolock/og.png">
-<meta property="og:image:width" content="400">
-<meta property="og:image:height" content="400">
-<meta property="og:image:alt" content="BlockOlock blocks">
-<meta name="twitter:card" content="summary">
 <link rel="alternate" hreflang="ko" href="https://janas-studio.com/blockolock/">
 <link rel="alternate" hreflang="en" href="https://janas-studio.com/blockolock/en/">
 <link rel="alternate" hreflang="x-default" href="https://janas-studio.com/blockolock/">
@@ -56,24 +47,35 @@
   ]
 }
 </script>
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png?v=janas-1">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png?v=janas-1">
+<link rel="apple-touch-icon" sizes="180x180" href="../../favicon.png?v=janas-1">
+<meta property="og:image" content="https://janas-studio.com/janas-studio.png">
+<meta property="og:image:width" content="306">
+<meta property="og:image:height" content="306">
+<meta property="og:image:alt" content="JANAS Studio logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://janas-studio.com/janas-studio.png">
+<meta name="twitter:image:alt" content="JANAS Studio logo">
 <title>BlockOlock | Block puzzle by JANAS Studio</title>
 <meta name="description" content="Fill a row, column or square to clear the board and keep the combo going in BlockOlock. Try a daily mission or chase a new high score. On the App Store and Google Play.">
-<link rel="stylesheet" href="../../home.css?v=swipe">
+<link rel="stylesheet" href="../../home.css?v=light-1">
 <script defer src="../../locale.js?v=pages"></script>
-<script defer src="../../home.js?v=swipe"></script>
+<script defer src="../../home.js?v=light-1"></script>
 <noscript><style>.langs, #peek { display:none; }</style></noscript>
 </head>
 <body>
   <header>
     <div class="wrap top">
       <a href="../../en" class="brand" aria-label="JANAS Studio home">
-        <img src="../../company-character.webp" width="489" height="512" alt="">
-        <img src="../../company-logo.webp" width="1000" height="334" alt="JANAS Studio">
+        <img src="../../light/character.webp" width="489" height="512" alt="">
+        <img src="../../light/wordmark.webp" width="1000" height="334" alt="JANAS Studio">
       </a>
       <nav aria-label="Main navigation">
         <a href="../../en">Studio</a>
         <a href="../../glee/en/" class="gameLink">Glee Coloring</a>
         <a href="../../blockolock/en/" class="gameLink" aria-current="page">BlockOlock</a>
+        <a href="../../tilo/en/" class="gameLink">Tilo Mahjong</a>
       </nav>
       <noscript><a href="../?lang=ko">한국어</a></noscript>
       <div class="langs" role="group" aria-label="Language">
@@ -88,24 +90,24 @@
     <section id="games" class="wrap games">
       <div class="gameHead">
         <div>
-          <div class="eyeline">OUR GAMES</div>
-          <h2>A little joy at your fingertips</h2>
+          <div class="eyeline">BLOCK PUZZLE</div>
+          <h2>Lines and squares go pop!</h2>
         </div>
       </div>
       <div id="block" class="gameContent">
 
         <article class="feature block">
           <div class="copy">
-            <h1><img class="bobLogo" src="../../blockolock/title.png" width="1068" height="225" alt="BlockOlock"></h1>
+            <h1><img class="bobLogo" src="../../light/block-title.webp" width="1068" height="225" alt="BlockOlock" fetchpriority="high"></h1>
             <h3><span>Place your blocks.</span><span>Keep the combo going!</span></h3>
             <p><span>Fill a row, column or square to clear the board. </span><br><span>Chase a new high score or try a daily mission.</span></p>
             <!-- 스토어 배지: BlockOlock 2.0.0 출시(2026-12-29) 뒤 Glee Coloring과 같은 모양으로 넣음 -->
             <div class="stores">
               <a class="apple" target="_blank" rel="noopener noreferrer" href="https://apps.apple.com/us/app/blockolock/id1492942428">
-                <img src="../../badges/app-store-en.svg" loading="lazy" alt="Download on the App Store">
+                <img src="../../badges/app-store-en.svg" width="120" height="40" alt="Download on the App Store">
               </a>
               <a href="https://play.google.com/store/apps/details?id=com.janasstudio.blockolock" rel="noopener noreferrer" target="_blank">
-                <img src="../../badges/google-play-en.png" loading="lazy" alt="Get it on Google Play">
+                <img src="../../light/google-play-en.webp" width="480" height="143" alt="Get it on Google Play">
               </a>
             </div>
             <button class="cta" type="button" id="peek" aria-controls="block-shots"><span>See game screens</span></button>
@@ -143,11 +145,11 @@
         <div class="shots" id="block-shots">
           <h3>In the game</h3>
           <div class="film">
-            <button type="button" aria-haspopup="dialog"><img src="../../blockolock/screen-en-001.webp" alt="250,000 points" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../../blockolock/screen-en-002.webp" alt="Kitty Hide-and-Seek" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../../blockolock/screen-en-003.webp" alt="Fever Mode" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../../blockolock/screen-en-004.webp" alt="Play with Siki" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../../blockolock/screen-en-005.webp" alt="Hop to the Moon!" loading="lazy" decoding="async" width="720" height="1564"></button>
+            <button type="button" data-full="../../blockolock/screen-en-001.webp" aria-haspopup="dialog"><img srcset="../../light/blockolock-screen-en-001-216.webp 216w, ../../light/blockolock-screen-en-001-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/blockolock-screen-en-001-216.webp" alt="250,000 points" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../../blockolock/screen-en-002.webp" aria-haspopup="dialog"><img srcset="../../light/blockolock-screen-en-002-216.webp 216w, ../../light/blockolock-screen-en-002-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/blockolock-screen-en-002-216.webp" alt="Kitty Hide-and-Seek" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../../blockolock/screen-en-003.webp" aria-haspopup="dialog"><img srcset="../../light/blockolock-screen-en-003-216.webp 216w, ../../light/blockolock-screen-en-003-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/blockolock-screen-en-003-216.webp" alt="Fever Mode" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../../blockolock/screen-en-004.webp" aria-haspopup="dialog"><img srcset="../../light/blockolock-screen-en-004-216.webp 216w, ../../light/blockolock-screen-en-004-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/blockolock-screen-en-004-216.webp" alt="Play with Siki" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../../blockolock/screen-en-005.webp" aria-haspopup="dialog"><img srcset="../../light/blockolock-screen-en-005-216.webp 216w, ../../light/blockolock-screen-en-005-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/blockolock-screen-en-005-216.webp" alt="Hop to the Moon!" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
           </div>
         </div>
       </div>

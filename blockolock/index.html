@@ -5,21 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preload" href="../fonts/janas-sans.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="../fonts/Jalnan.ttf" as="font" type="font/ttf" crossorigin>
 <meta name="theme-color" content="#23242B">
-<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
-<link rel="icon" type="image/png" href="../favicon.png">
-<link rel="apple-touch-icon" href="../favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JANAS Studio">
 <meta property="og:url" content="https://janas-studio.com/blockolock/">
 <meta property="og:title" content="블록올록(BlockOlock) | 콤보로 터뜨리는 블록 퍼즐">
 <meta property="og:description" content="줄이나 정사각형을 채워 블록을 터뜨리는 블록 퍼즐, 블록올록(BlockOlock). 콤보를 이어 가며 매일 새로운 미션과 최고 기록에 도전하세요. App Store와 Google Play에서 만나보세요.">
-<meta property="og:image" content="https://janas-studio.com/blockolock/og.png">
-<meta property="og:image:width" content="400">
-<meta property="og:image:height" content="400">
-<meta property="og:image:alt" content="BlockOlock 블록 그림">
-<meta name="twitter:card" content="summary">
 <link rel="alternate" hreflang="ko" href="https://janas-studio.com/blockolock/">
 <link rel="alternate" hreflang="en" href="https://janas-studio.com/blockolock/en/">
 <link rel="alternate" hreflang="x-default" href="https://janas-studio.com/blockolock/">
@@ -56,24 +47,35 @@
   ]
 }
 </script>
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png?v=janas-1">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png?v=janas-1">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon.png?v=janas-1">
+<meta property="og:image" content="https://janas-studio.com/janas-studio.png">
+<meta property="og:image:width" content="306">
+<meta property="og:image:height" content="306">
+<meta property="og:image:alt" content="JANAS Studio 로고">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://janas-studio.com/janas-studio.png">
+<meta name="twitter:image:alt" content="JANAS Studio 로고">
 <title>블록올록(BlockOlock) | 콤보로 터뜨리는 블록 퍼즐</title>
 <meta name="description" content="줄이나 정사각형을 채워 블록을 터뜨리는 블록 퍼즐, 블록올록(BlockOlock). 콤보를 이어 가며 매일 새로운 미션과 최고 기록에 도전하세요. App Store와 Google Play에서 만나보세요.">
-<link rel="stylesheet" href="../home.css?v=swipe">
+<link rel="stylesheet" href="../home.css?v=light-1">
 <script defer src="../locale.js?v=pages"></script>
-<script defer src="../home.js?v=swipe"></script>
+<script defer src="../home.js?v=light-1"></script>
 <noscript><style>.langs, #peek { display:none; }</style></noscript>
 </head>
 <body>
   <header>
     <div class="wrap top">
       <a href="../" class="brand" aria-label="자나스 스튜디오 홈">
-        <img src="../company-character.webp" width="489" height="512" alt="">
-        <img src="../company-logo.webp" width="1000" height="334" alt="JANAS Studio">
+        <img src="../light/character.webp" width="489" height="512" alt="">
+        <img src="../light/wordmark.webp" width="1000" height="334" alt="JANAS Studio">
       </a>
       <nav aria-label="주 메뉴">
         <a href="../">Studio</a>
         <a href="../glee/" class="gameLink">Glee Coloring</a>
         <a href="../blockolock/" class="gameLink" aria-current="page">BlockOlock</a>
+        <a href="../tilo/" class="gameLink">Tilo Mahjong</a>
       </nav>
       <noscript><a href="en/">English</a></noscript>
       <div class="langs" role="group" aria-label="언어">
@@ -88,24 +90,24 @@
     <section id="games" class="wrap games">
       <div class="gameHead">
         <div>
-          <div class="eyeline">OUR GAMES</div>
-          <h2>손끝에서 시작되는 작은 즐거움</h2>
+          <div class="eyeline">BLOCK PUZZLE</div>
+          <h2>가로, 세로, 네모까지 팡!</h2>
         </div>
       </div>
       <div id="block" class="gameContent">
 
         <article class="feature block">
           <div class="copy">
-            <h1><img class="bobLogo" src="../blockolock/title.png" width="1068" height="225" alt="BlockOlock"></h1>
+            <h1><img class="bobLogo" src="../light/block-title.webp" width="1068" height="225" alt="BlockOlock" fetchpriority="high"></h1>
             <h3><span>블록을 맞추고,</span><span>콤보를 이어 가요!</span></h3>
             <p><span>줄이나 정사각형을 채워 블록을 터뜨려요. </span><br><span>매일 새로운 미션과 최고 기록에 도전하세요.</span></p>
             <!-- 스토어 배지: BlockOlock 2.0.0 출시(2026-12-29) 뒤 Glee Coloring과 같은 모양으로 넣음 -->
             <div class="stores">
               <a class="apple" target="_blank" rel="noopener noreferrer" href="https://apps.apple.com/kr/app/blockolock/id1492942428">
-                <img src="../badges/app-store-ko.svg" loading="lazy" alt="App Store에서 다운로드">
+                <img src="../badges/app-store-ko.svg" width="130" height="40" alt="App Store에서 다운로드">
               </a>
               <a href="https://play.google.com/store/apps/details?id=com.janasstudio.blockolock" rel="noopener noreferrer" target="_blank">
-                <img src="../badges/google-play-ko.png" loading="lazy" alt="Google Play에서 다운로드">
+                <img src="../light/google-play-ko.webp" width="484" height="144" alt="Google Play에서 다운로드">
               </a>
             </div>
             <button class="cta" type="button" id="peek" aria-controls="block-shots"><span>게임 화면 살펴보기</span></button>
@@ -143,11 +145,11 @@
         <div class="shots" id="block-shots">
           <h3>블록올록 플레이 화면</h3>
           <div class="film">
-            <button type="button" aria-haspopup="dialog"><img src="../blockolock/screen-001.webp" alt="25만 점 돌파" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../blockolock/screen-002.webp" alt="냥이랑 숨바꼭질" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../blockolock/screen-003.webp" alt="피버 타임" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../blockolock/screen-004.webp" alt="씩씩이와 함께" loading="lazy" decoding="async" width="720" height="1564"></button>
-            <button type="button" aria-haspopup="dialog"><img src="../blockolock/screen-005.webp" alt="달까지 깡총!" loading="lazy" decoding="async" width="720" height="1564"></button>
+            <button type="button" data-full="../blockolock/screen-001.webp" aria-haspopup="dialog"><img srcset="../light/blockolock-screen-001-216.webp 216w, ../light/blockolock-screen-001-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../light/blockolock-screen-001-216.webp" alt="25만 점 돌파" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../blockolock/screen-002.webp" aria-haspopup="dialog"><img srcset="../light/blockolock-screen-002-216.webp 216w, ../light/blockolock-screen-002-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../light/blockolock-screen-002-216.webp" alt="냥이랑 숨바꼭질" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../blockolock/screen-003.webp" aria-haspopup="dialog"><img srcset="../light/blockolock-screen-003-216.webp 216w, ../light/blockolock-screen-003-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../light/blockolock-screen-003-216.webp" alt="피버 타임" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../blockolock/screen-004.webp" aria-haspopup="dialog"><img srcset="../light/blockolock-screen-004-216.webp 216w, ../light/blockolock-screen-004-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../light/blockolock-screen-004-216.webp" alt="씩씩이와 함께" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
+            <button type="button" data-full="../blockolock/screen-005.webp" aria-haspopup="dialog"><img srcset="../light/blockolock-screen-005-216.webp 216w, ../light/blockolock-screen-005-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../light/blockolock-screen-005-216.webp" alt="달까지 깡총!" loading="lazy" decoding="async" width="720" height="1564" fetchpriority="low"></button>
           </div>
         </div>
       </div>

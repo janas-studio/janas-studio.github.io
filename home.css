@@ -285,14 +285,74 @@ footer a:hover { color:#65ebca; }
 .block .copy{padding-top:19px}
 .block .copy .stores+.cta{margin-top:8px}
 }
-.tile-teal { background-image: url("blockolock/teal.png"); }
-.tile-purple { background-image: url("blockolock/purple.png"); }
-.tile-sky { background-image: url("blockolock/sky.png"); }
-.tile-raspberry { background-image: url("blockolock/raspberry.png"); }
-.tile-lime { background-image: url("blockolock/lime.png"); }
-.tile-orange { background-image: url("blockolock/orange.png"); }
+.tile-teal { background-image: url("light/tile-teal.webp"); }
+.tile-purple { background-image: url("light/tile-purple.webp"); }
+.tile-sky { background-image: url("light/tile-sky.webp"); }
+.tile-raspberry { background-image: url("light/tile-raspberry.webp"); }
+.tile-lime { background-image: url("light/tile-lime.webp"); }
+.tile-orange { background-image: url("light/tile-orange.webp"); }
 @media (prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto; }
   * { transition:none !important; }
   .print:hover { translate:none; }
+}
+
+/* 메뉴 4개에 맞춘 간격. 로고 위치는 404.html과 같게 둡니다. */
+@media (min-width:951px) and (max-width:1030px) {
+  nav { gap:clamp(22px,2.5vw,26px); }
+}
+@media (min-width:701px) and (max-width:800px) {
+  nav { font-size:clamp(13px,1.8vw,14px); gap:clamp(10px,calc(5vw - 25px),15px); }
+  .langs button { width:38px; }
+}
+@media (max-width:700px) {
+  nav { width:100%; justify-content:space-between; gap:0; max-width:425px; justify-self:center; font-size:clamp(12px,3.68vw,16px); }
+  html[lang=en] .gameHead h2 { font-size:clamp(19px,6.15vw,24px); text-wrap:balance; }
+}
+
+/* Studio 첫 화면: 게임 카드 3장(누르면 각 게임 페이지) */
+.keyart { width:100%; aspect-ratio:1.24; }
+.keyart .print { width:39.5%; border-width:clamp(4px,.52vw,8px); }
+.keyart .first { left:4.7%; top:4%; transform:rotate(-10deg); }
+.keyart .next { right:4.7%; bottom:auto; top:4%; transform:rotate(10deg); }
+.keyart .third { width:36%; left:31%; bottom:1%; transform:rotate(-3deg); background:#0e4640 url("light/bamboo.webp") center top / cover no-repeat; }
+.keyart .third::after { content:""; position:absolute; inset:0; z-index:-1; background:inherit; background-position:center bottom; mask-image:linear-gradient(transparent 25%,#000 78%); }
+.third img { width:92%; height:auto; }
+.keyart .mark { top:-1%; left:50%; right:auto; translate:-50% 0; font-size:clamp(26px,3.6vw,53px); }
+.keyart .mark.mint { top:auto; left:15%; bottom:8%; }
+.keyart .print:focus-visible { z-index:5; }
+@media (max-width:700px) {
+  .keyart { width:min(100%,420px); }
+  .heroBody { gap:30px; padding-bottom:32px; }
+  .keyart .mark { font-size:clamp(25px,7vw,35px); }
+}
+
+/* Tilo Mahjong */
+.tilo .tiloLogo { width:min(56%,265px); margin:0 0 6% -.5%; container-type:inline-size; }
+.tiloLogo img { display:block; width:100%; height:auto; }
+.tiloLogo span { display:block; margin-top:2%; color:#ffd79f; font:700 11cqw/1.1 Georgia,"Times New Roman",serif; letter-spacing:.28em; padding-left:.28em; text-transform:uppercase; text-align:center; }
+.tilo .art { background:#143637; overflow:hidden; }
+.tilo .art::before,.tilo .art::after { content:""; position:absolute; width:35%; z-index:-1; mix-blend-mode:multiply; opacity:.48; }
+.tilo .art::before { left:0; top:0; aspect-ratio:708/1104; background:url("tilo/bamboo_left.webp") left top/contain no-repeat; }
+.tilo .art::after { right:0; bottom:0; aspect-ratio:672/1044; background:url("tilo/bamboo_right.webp") right bottom/contain no-repeat; }
+.tilo .board { position:relative; width:min(72%,31vw,411px); }
+.tilo .board img { width:100%; height:auto; }
+.tilo .board .match { position:absolute; width:58.28%; top:50%; left:50%; translate:-50% -50%; filter:drop-shadow(0 3px 5px #14231fb8); }
+/* 출시 전 안내. 출시되면 스토어 배지로 바꿉니다. */
+.soon { width:max-content; margin-top:20px; padding:5px 13px; border:1px solid #00ce9d80; border-radius:30px; color:var(--mint); font-size:15px; font-weight:650; }
+.tilo .copy .cta { margin-top:20px; }
+.tilo .copy p { text-wrap:balance; }
+@media (min-width:701px) and (max-width:1000px) {
+  .tilo .board { width:82%; }
+  .tilo .copy p br { display:none; }
+}
+@media (max-width:700px) {
+  .tilo .tiloLogo { width:min(54%,198px); margin:0 0 18px -.5%; }
+  .tilo .copy { padding:26px 7% 24px; }
+  .soon { margin-top:15px; font-size:14px; }
+  .tilo .copy .cta { margin-top:16px; }
+  .tilo .art { padding:30px 0; margin:0; }
+  .tilo .board { width:min(73%,314px); }
+  .tilo .copy p span { display:inline; }
+  .tilo .copy p span+span::before { content:none; }
 }

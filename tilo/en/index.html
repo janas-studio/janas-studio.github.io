@@ -1,0 +1,158 @@
+<!doctype html>
+<!-- Tilo Mahjong 영어 페이지(주소 /tilo/en/). 2026-12-30 디자이너 전달. 문구·구조를 고치면 ../index.html(짝 언어)도 함께 고칩니다. 머리 줄·맨 아래 칸은 홈과 모든 게임 페이지가 같아야 합니다. -->
+<html lang="en" data-page="tilo" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="../../fonts/janas-sans.woff" as="font" type="font/woff" crossorigin>
+<meta name="theme-color" content="#23242B">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png?v=janas-1">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png?v=janas-1">
+<link rel="apple-touch-icon" sizes="180x180" href="../../favicon.png?v=janas-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JANAS Studio">
+<meta property="og:url" content="https://janas-studio.com/tilo/en/">
+<meta property="og:title" content="Tilo Mahjong | Mahjong solitaire by JANAS Studio">
+<meta property="og:description" content="Match two tiles at a time and clear the layered board in Tilo Mahjong. Pair up cats and squishy jelly tiles, crack the ice and match keys to open locks.">
+<meta property="og:image" content="https://janas-studio.com/janas-studio.png">
+<meta property="og:image:width" content="306">
+<meta property="og:image:height" content="306">
+<meta property="og:image:alt" content="JANAS Studio logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://janas-studio.com/janas-studio.png">
+<meta name="twitter:image:alt" content="JANAS Studio logo">
+<link rel="alternate" hreflang="ko" href="https://janas-studio.com/tilo/">
+<link rel="alternate" hreflang="en" href="https://janas-studio.com/tilo/en/">
+<link rel="alternate" hreflang="x-default" href="https://janas-studio.com/tilo/">
+<link rel="canonical" href="https://janas-studio.com/tilo/en/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "@id": "https://janas-studio.com/tilo/#game",
+  "name": "Tilo Mahjong",
+  "url": "https://janas-studio.com/tilo/en/",
+  "description": "Match two tiles at a time and clear the layered board in Tilo Mahjong. Pair up cats and squishy jelly tiles, crack the ice and match keys to open locks.",
+  "image": "https://janas-studio.com/light/mahjong-board.webp",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "gamePlatform": [
+    "iOS",
+    "Android"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://janas-studio.com/#organization",
+    "name": "JANAS Studio",
+    "url": "https://janas-studio.com/"
+  },
+  "alternateName": [
+    "틸로 마작"
+  ]
+}
+</script>
+<title>Tilo Mahjong | Mahjong solitaire by JANAS Studio</title>
+<meta name="description" content="Match two tiles at a time and clear the layered board in Tilo Mahjong. Pair up cats and squishy jelly tiles, crack the ice and match keys to open locks.">
+<link rel="stylesheet" href="../../home.css?v=light-1">
+<script defer src="../../locale.js?v=pages"></script>
+<script defer src="../../home.js?v=light-1"></script>
+<noscript><style>.langs, #peek { display:none; }</style></noscript>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a href="../../en" class="brand" aria-label="JANAS Studio home">
+        <img src="../../light/character.webp" width="489" height="512" alt="">
+        <img src="../../light/wordmark.webp" width="1000" height="334" alt="JANAS Studio">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../en">Studio</a>
+        <a href="../../glee/en/" class="gameLink">Glee Coloring</a>
+        <a href="../../blockolock/en/" class="gameLink">BlockOlock</a>
+        <a href="../../tilo/en/" class="gameLink" aria-current="page">Tilo Mahjong</a>
+      </nav>
+      <noscript><a href="../?lang=ko">한국어</a></noscript>
+      <div class="langs" role="group" aria-label="Language">
+        <button aria-pressed="false" data-lang="ko" lang="ko" aria-label="한국어">KO</button>
+        <span>/</span>
+        <button aria-pressed="true" data-lang="en" lang="en" aria-label="English">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="games" class="wrap games">
+      <div class="gameHead">
+        <div>
+          <div class="eyeline">MAHJONG SOLITAIRE</div>
+          <h2>Find pairs, layer by layer</h2>
+        </div>
+      </div>
+      <div id="tilo" class="gameContent">
+        <article class="feature tilo">
+          <div class="copy">
+            <h1 class="tiloLogo"><img src="../../light/mahjong-title.webp" width="756" height="228" alt="Tilo Mahjong" fetchpriority="high"><span aria-hidden="true">Mahjong</span></h1>
+            <h3><span>Match two tiles.</span><span>Clear the board!</span></h3>
+            <p><span>Pair up cats and squishy jelly tiles. </span><br><span>Crack the ice and match keys to open locks.</span></p>
+            <!-- 출시되면 이 줄을 BlockOlock처럼 스토어 배지(div.stores)로 바꿉니다. -->
+            <div class="soon">Coming soon</div>
+            <button class="cta" type="button" id="peek" aria-controls="tilo-shots"><span>See game screens</span></button>
+          </div>
+          <div class="art">
+            <div class="board" role="img" aria-label="Two red dragon tiles on a diamond-shaped mahjong board">
+              <img src="../../light/mahjong-board.webp" width="1057" height="1070" alt="" fetchpriority="high">
+              <img class="match" src="../../tilo/pair.webp" width="616" height="386" alt="">
+            </div>
+          </div>
+        </article>
+        <div class="shots" id="tilo-shots">
+          <h3>Tilo Mahjong in play</h3>
+          <div class="film">
+            <button type="button" data-full="../../tilo/screen-en-001.webp" aria-haspopup="dialog"><img srcset="../../light/tilo-screen-en-001-216.webp 216w, ../../light/tilo-screen-en-001-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/tilo-screen-en-001-216.webp" alt="Tap two tiles to make a match" loading="lazy" decoding="async" width="804" height="1748" fetchpriority="low"></button>
+            <button type="button" data-full="../../tilo/screen-en-002.webp" aria-haspopup="dialog"><img srcset="../../light/tilo-screen-en-002-216.webp 216w, ../../light/tilo-screen-en-002-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/tilo-screen-en-002-216.webp" alt="Match the cute cats" loading="lazy" decoding="async" width="804" height="1748" fetchpriority="low"></button>
+            <button type="button" data-full="../../tilo/screen-en-003.webp" aria-haspopup="dialog"><img srcset="../../light/tilo-screen-en-003-216.webp 216w, ../../light/tilo-screen-en-003-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/tilo-screen-en-003-216.webp" alt="Soft, squishy jelly tiles" loading="lazy" decoding="async" width="804" height="1748" fetchpriority="low"></button>
+            <button type="button" data-full="../../tilo/screen-en-004.webp" aria-haspopup="dialog"><img srcset="../../light/tilo-screen-en-004-216.webp 216w, ../../light/tilo-screen-en-004-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/tilo-screen-en-004-216.webp" alt="Smash through the ice" loading="lazy" decoding="async" width="804" height="1748" fetchpriority="low"></button>
+            <button type="button" data-full="../../tilo/screen-en-005.webp" aria-haspopup="dialog"><img srcset="../../light/tilo-screen-en-005-216.webp 216w, ../../light/tilo-screen-en-005-480.webp 480w" sizes="(max-width: 700px) 16.75vw, (max-width: 1360px) 16.6vw, 226px" src="../../light/tilo-screen-en-005-216.webp" alt="Match the keys to open the locks" loading="lazy" decoding="async" width="804" height="1748" fetchpriority="low"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot" id="contact">
+        <div>
+          <h3>Bringing everyday joy through puzzles.</h3>
+          <div class="motto">LET’S PLAY A LITTLE.</div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:pioneer.janas@gmail.com">pioneer.janas@gmail.com</a>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <a href="../../privacy/en/">Privacy Policy</a>
+          <a href="../../terms/en/">Terms of Service</a>
+          <a href="../../data-deletion/en/">Data Deletion</a>
+        </div>
+      </div>
+      <div class="bottom">
+        © 2026 자나스 스튜디오(JANAS Studio).
+        <a href="#">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 이미지 확대 창: 좌우로 밀거나 화살표로 넘깁니다. 그림은 home.js가 누른 묶음에서 채웁니다. -->
+  <dialog id="viewer">
+    <div class="slides"></div>
+    <button type="button" class="step prev" aria-label="Previous image"></button>
+    <button type="button" class="step next" aria-label="Next image"></button>
+    <div class="count" aria-live="polite"></div>
+    <button type="button" class="close" aria-label="Close image">×</button>
+  </dialog>
+</body>
+</html>

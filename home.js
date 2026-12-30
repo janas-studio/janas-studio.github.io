@@ -3,10 +3,12 @@
 (() => {
   const find = selector => document.querySelector(selector)
 
-  // BlockOlock 페이지의 ‘게임 화면 살펴보기’ 버튼(다른 페이지에는 없음)
-  find('#peek')?.addEventListener('click', () => {
-    find('#block-shots').scrollIntoView({ block: 'start' })
-    find('#block-shots button').focus({ preventScroll: true })
+  // ‘게임 화면 살펴보기’ 버튼(BlockOlock·Tilo Mahjong): aria-controls에 적힌 화면 묶음으로 내려갑니다. 주소에 #을 남기지 않습니다.
+  const peek = find('#peek')
+  peek?.addEventListener('click', () => {
+    const shots = document.getElementById(peek.getAttribute('aria-controls'))
+    shots.scrollIntoView({ block: 'start' })
+    shots.querySelector('button').focus({ preventScroll: true })
   })
 
   // 맨 위로: 주소에 #을 남기지 않고 올라갑니다.
@@ -28,14 +30,37 @@
   let current = 0
   let settle = 0
 
-  // 지금 그림의 번호·화살표를 맞추고, 앞뒤 그림을 미리 불러옵니다(갤러리 원본은 용량이 커서 한꺼번에 받지 않음).
+  // 확대용 원본을 불러옵니다. 원본이 준비되기 전에는 화면에 있던 미리보기를 유지합니다.
+  function loadFull(image, priority) {
+    if (!image) return
+    if (image.ready) {
+      if (priority === 'high') image.file.fetchPriority = priority
+      return image.ready
+    }
+    const file = image.file
+    file.fetchPriority = priority
+    file.src = image.full
+    image.ready = file.decode().then(() => {
+      image.preview.replaceWith(file)
+      return true
+    }).catch(() => {
+      image.ready = null
+      return false
+    })
+    return image.ready
+  }
+
+  // 지금 그림의 번호·화살표를 맞추고, 원본을 먼저 받은 뒤 앞뒤 원본을 이어서 받습니다(데이터 절약 모드면 앞뒤는 받지 않음).
   function show(index) {
     current = Math.max(0, Math.min(images.length - 1, index))
-    for (const image of images.slice(Math.max(0, current - 1), current + 2)) {
-      if (!image.src) image.src = image.dataset.src
-    }
+    const image = images[current]
+    loadFull(image, 'high').then(loaded => {
+      if (!loaded || !viewer.open || images[current] !== image || navigator.connection?.saveData) return
+      loadFull(images[current + 1], 'low')
+      loadFull(images[current - 1], 'low')
+    })
     count.textContent = `${current + 1} / ${images.length}`
-    viewer.setAttribute('aria-label', images[current].alt)
+    viewer.setAttribute('aria-label', image.file.alt)
     prev.disabled = current === 0
     next.disabled = current === images.length - 1
   }
@@ -51,15 +76,18 @@
     buttons.forEach((button, index) => button.addEventListener('click', () => {
       images = buttons.map(item => {
         const thumb = item.querySelector('img')
-        const image = new Image()
-        image.alt = thumb.alt
-        image.dataset.src = item.dataset.full || thumb.src
-        return image
+        const preview = new Image()
+        const file = new Image()
+        preview.alt = file.alt = thumb.alt
+        preview.src = thumb.currentSrc || thumb.src
+        preview.style.width = item.closest('.pieces') ? 'min(90vw, 66.4dvh)' : 'min(90vw, 38.2dvh)'
+        preview.style.objectFit = 'contain'
+        return { preview, file, full: item.dataset.full || thumb.src }
       })
       slides.replaceChildren(...images.map(image => {
         const slide = document.createElement('div')
         slide.className = 'slide'
-        slide.append(image)
+        slide.append(image.preview)
         return slide
       }))
       viewer.showModal()
